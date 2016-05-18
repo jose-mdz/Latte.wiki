@@ -1,0 +1,3 @@
+- text: Text to show on field
+- type: `string | text | html | number | integer | float | boolean | password | md5-password | date | time | enumeration | combo | record-combo | radio | flags | file | image | custom`
+- recordType: Name of the class of the record, when `type` set to `record`
