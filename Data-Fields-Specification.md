@@ -5,7 +5,26 @@ The following fields can be used to mark metadata on records specification
 - **readOnly**:boolean Flag to indicate if field should be read-only. 
 - **recordType**:string Name of the class of the record, when `type` set to `record`
 - **text**:string Text to show on field
-- **type**:string Any of the values: `string | text | html | number | integer | float | boolean | password | md5-password | date | time | enumeration | combo | record-combo | radio | flags | file | image | custom`
+- **type**:string Any of the values:
+  * `string`
+  * `text`
+  * `html`
+  * `number`
+  * `integer`
+  * `float`
+  * `boolean`
+  * `password`
+  * `date`
+  * `time`
+  * `enumeration`
+  * `combo`
+  * `radio`
+  * `flags`
+  * `file`
+  * `image`
+  * `custom`
+  * `record`
+  * `record-combo`
 - **visible**:boolean Indicates if field should be visible on UI
 
 Example:
