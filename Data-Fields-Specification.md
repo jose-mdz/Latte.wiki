@@ -16,6 +16,7 @@ The following fields can be used to mark metadata on records specification
   * `password`
   * `date`
   * `time`
+  * `datetime`
   * `enumeration`
   * `combo`
   * `radio`
