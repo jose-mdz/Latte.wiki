@@ -54,6 +54,7 @@ Example:
 
 ## Implementing a Record Field
 Specify the type of field and `loaderFunction`
+
     iduser: {
         text: strings.user,
         type: 'record',
@@ -62,6 +63,7 @@ Specify the type of field and `loaderFunction`
     }
 
 Implement loader function:
+
         /**
          * Gets the suggestion loader
          * @returns {*}
