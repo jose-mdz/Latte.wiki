@@ -10,6 +10,10 @@
       return IconItem.standard(2, 1)
     }
 
+    getIcon32(): IconItem{
+      return IconItem.standard(2, 1, 32)
+    }
+
 ## Loading Children
 Call for loading children
 
@@ -20,7 +24,10 @@ Call for loading children
            }
       });
     }
-The call should manage adding new children for the record.
+- The call should manage adding new children for the record.
+- If item is never going to load any children you may set the **`loadsChildren`** flag to `false`
+- If item is never going to load any children folders, you may set the **`loadsChildrenFolders`** flag to `false`
+- If you modify the children of the item outside this method on other time, call `onChildrenChanged()` so the explorer may reload accordingly.
 
 ## Adding Buttons or Items for Actions
 
@@ -31,7 +38,11 @@ The call should manage adding new children for the record.
         });
       ];
     }
-
+    
+    getChildrenItems: Item[]{
+       return [];
+    }
+`getChildrenItems` will place actions that apply only for child items.
 
 ## Columns for ListView
 
@@ -54,4 +65,24 @@ Boolean indicating if item is allowed to be deleted. Default value is **false**
 
     getCanBeDeleted(): boolean{
       return false;
+    }
+
+## Showing a Detail View
+You may return a view who handles detail of the item when selected.
+
+    getDetailView(): View{
+      return new PersonView(this.person);
+    }
+
+## Modifying the TreeItem and ListViewItem
+The item automatically creates this items to represent them in the explorer, though you can change them in order to add further customization
+
+    createTreeItem(): TreeItem{
+      var item = super.createTreeItem()
+      item.css('background', 'red')
+    }
+
+    createListViewItem(): ListViewItem{
+      var item = super.createListViewItem()
+      item.css('background', 'red')
     }
