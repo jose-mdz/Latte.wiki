@@ -2,7 +2,7 @@ The following fields can be used to mark metadata on records specification
 
 - **loaderFunction**:Function Method to use as loader of suggestions, when `type` set to `record`
 - **options**:(Array|Object) Options to display if `type` set to `combo`. If Object, keys will be used as values
-- **readOnly**:boolean Flag to indicate if field should be read-only. 
+- **readonly**:boolean Flag to indicate if field should be read-only. 
 - **recordType**:string Name of the class of the record, when `type` set to `record`
 - **text**:string Text to show on field
 - **type**:string Any of the values:
