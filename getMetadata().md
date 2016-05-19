@@ -71,12 +71,12 @@ Implement loader function:
         static suggestionLoader(){
             return (d: DataRecordValueItem, callback: (items: Array<Item>) => any): Message  => {
 
-                return User.getCatalog().send((users: User[]) => {
+                return User.search(d.text).send((users: User[]) => {
                     var items: Array<Item> = [];
 
                     users.forEach((u: User) => {
                         var b = new ButtonItem(u.profile.name);
-                        b.description = u.uname;
+                        b.description = u.userName;
                         items.push(b);
                     });
 
