@@ -45,9 +45,10 @@ Call for loading children
 `getChildrenItems` will place actions that apply only for child items.
 
 ## Columns for ListView
+Columns must match name of fields provided by the record's `getMetadata`
 
     getColumns(): string[]{
-      return ["Name", "Age", "Height"]
+      return ['name', 'age', 'height']
     }
 
 ## Columns With Custom Width
