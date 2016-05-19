@@ -51,3 +51,35 @@ Example:
                  }
               }
            }
+
+## Implementing a Record Field
+Specify the type of field and `loaderFunction`
+    iduser: {
+        text: strings.user,
+        type: 'record',
+        recordType: 'User',
+        loaderFunction: User.suggestionLoader()
+    }
+
+Implement loader function:
+        /**
+         * Gets the suggestion loader
+         * @returns {*}
+         */
+        static suggestionLoader(){
+            return (d: DataRecordValueItem, callback: (items: Array<Item>) => any): Message  => {
+
+                return User.getCatalog().send((users: User[]) => {
+                    var items: Array<Item> = [];
+
+                    users.forEach((u: User) => {
+                        var b = new ButtonItem(u.profile.name);
+                        b.description = u.uname;
+                        items.push(b);
+                    });
+
+                    callback.call(this, items);
+
+                });
+            }
+        }
