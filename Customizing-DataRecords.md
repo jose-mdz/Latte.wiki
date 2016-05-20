@@ -85,3 +85,17 @@ Implement loader function:
                 });
             }
         }
+
+## Form Creation
+You can manipulate the automatic creation of the record's form by declaring one of this two methods:
+- `onFormCreating(form: DataRecordFormItem)` Occurs before filling form items
+- `onFormCreated(form: DataRecordFormItem)` Occurs after filling form items
+
+Example:
+
+    onFormCreated(form: DataRecordFormItem){
+
+      // Change color of iduser
+      form.byName('iduser').style.css('background', 'red');
+
+    }
