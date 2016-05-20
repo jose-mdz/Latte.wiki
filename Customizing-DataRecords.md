@@ -75,7 +75,7 @@ Implement loader function:
                     var items: Array<Item> = []
 
                     users.forEach((u: User) => {
-                        var b = new ButtonItem(u.profile.name)
+                        var b = new ButtonItem(u.name)
                         b.click.add(() => { d.record = u })
                         items.push(b)
                     });
