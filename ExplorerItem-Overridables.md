@@ -51,7 +51,9 @@ Columns must match name of fields provided by the record's `getMetadata`
       return ['name', 'age', 'height']
     }
 
-## Columns With Custom Width
+## Customizing Columns
+
+**Custom column width**
 
     getColumnWithFor(name: string): number{
       if(name == "Height"){
@@ -60,6 +62,17 @@ Columns must match name of fields provided by the record's `getMetadata`
       return super.getColumnWithFor(name)
     }
 This example only sets a different column width for the "Name" column. In other cases it calls `super` method to assign default column width.
+
+**Custom column `Item`**
+
+    getItemForColumn(name: string): Item{
+      if(name == 'id'){
+        return new ButtonItem("Delete")
+      }else{
+        return super.getItemForColumn(name)
+      }
+    }
+This example creates a button item instead a typical label for the column.
 
 ## Item Deletion
 Boolean indicating if item is allowed to be deleted. Default value is **false**
