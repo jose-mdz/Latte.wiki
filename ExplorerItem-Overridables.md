@@ -1,9 +1,9 @@
 ## Naming the Item
-
+```typescript
     getName(): string{
       return "Item 1"
     }
-
+```
 ## Assigning an Icon for the Item
 
     getIcon(): IconItem{
