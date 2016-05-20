@@ -30,61 +30,59 @@ The following fields can be used to mark metadata on records specification
 
 Example:
 ```typescript
-    getMetadata(): any{
-            return {
+getMetadata(): any{
+  return {
 
-                fields:{
-
-                    started: {
-                        text: strings.started,
-                        type: 'datetime',
-                        visible: false,
-                        readonly: true
-                    },
-
-                    ended: {
-                        text: strings.ended,
-                        type: 'datetime',
-                        visible: false,
-                        readonly: true
-                    }
-                 }
-              }
-           }
+    fields:{
+      started: {
+        text: strings.started,
+        type: 'datetime',
+        visible: false,
+        readonly: true
+      },
+      ended: {
+        text: strings.ended,
+        type: 'datetime',
+        visible: false,
+        readonly: true
+      }
+    }
+  }
+}
 ```
 ## Implementing a Record Field
 Specify the type of field and `loaderFunction`
 ```typescript
-    iduser: {
-        text: strings.user,
-        type: 'record',
-        recordType: 'User',
-        loaderFunction: User.suggestionLoader()
-    }
+iduser: {
+  text: strings.user,
+  type: 'record',
+  recordType: 'User',
+  loaderFunction: User.suggestionLoader()
+}
 ```
 Implement loader function:
 ```typescript
-        /**
-         * Gets the suggestion loader
-         * @returns {*}
-         */
-        static suggestionLoader(){
-            return (d: DataRecordValueItem, callback: (items: Array<Item>) => any): Message  => {
+/**
+* Gets the suggestion loader
+* @returns {*}
+*/
+static suggestionLoader(){
+  return (d: DataRecordValueItem, callback: (items: Array<Item>) => any): Message  => {
 
-                return User.search(d.text).send((users: User[]) => {
-                    var items: Array<Item> = []
+    return User.search(d.text).send((users: User[]) => {
+      var items: Array<Item> = []
 
-                    users.forEach((u: User) => {
-                        var b = new ButtonItem(u.name)
-                        b.click.add(() => { d.record = u })
-                        items.push(b)
-                    });
+      users.forEach((u: User) => {
+        var b = new ButtonItem(u.name)
+          b.click.add(() => { d.record = u })
+          items.push(b)
+      })
 
-                    callback.call(this, items)
+      callback.call(this, items)
 
-                });
-            }
-        }
+     })
+  }
+}
 ```
 ## Form Creation
 You can manipulate the automatic creation of the record's form by declaring one of this two methods:
@@ -93,10 +91,10 @@ You can manipulate the automatic creation of the record's form by declaring one 
 
 Example:
 ```typescript
-    onFormCreated(form: DataRecordFormItem){
+onFormCreated(form: DataRecordFormItem){
 
-      // Change color of iduser
-      form.byName('iduser').style.css('background', 'red');
+  // Change color of iduser
+  form.byName('iduser').style.css('background', 'red');
 
-    }
+}
 ```
