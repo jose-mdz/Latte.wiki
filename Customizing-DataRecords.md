@@ -84,6 +84,11 @@ static suggestionLoader(){
   }
 }
 ```
+The suggestion loader is a function who receives the following arguments:
+- `DataRecordValue` The item issuing the request
+- `(items: Array<Item>) => any)` The callback to call when suggestions are ready
+- It must return a `Message` object to issue the request when necessary
+
 ## Form Creation
 You can manipulate the automatic creation of the record's form by declaring one of this two methods:
 - `onFormCreating(form: DataRecordFormItem)` Occurs before filling form items
