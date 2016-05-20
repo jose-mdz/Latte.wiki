@@ -63,9 +63,9 @@ iduser: {
 Implement loader function:
 ```typescript
 /**
-* Gets the suggestion loader
-* @returns {*}
-*/
+ * Gets the suggestion loader
+ * @returns {*}
+ */
 static suggestionLoader(){
   return (d: DataRecordValueItem, callback: (items: Array<Item>) => any): Message  => {
 
