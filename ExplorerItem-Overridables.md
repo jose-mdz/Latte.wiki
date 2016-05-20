@@ -1,9 +1,17 @@
 ## Name & Icon of the Item
 ```typescript
+/**
+ * Gets the name of the item
+ * @Override
+ */
 getName(): string{
   return "Item 1"
 }
 
+/**
+ * Gets the icon of the item
+ * @Override
+ */
 getIcon(): IconItem{
   return IconItem.fileIcon()
 }
