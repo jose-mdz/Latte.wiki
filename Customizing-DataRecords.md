@@ -29,7 +29,7 @@ The following fields can be used to mark metadata on records specification
 - **visible**:boolean Indicates if field should be visible on UI
 
 Example:
-
+```typescript
     getMetadata(): any{
             return {
 
@@ -51,19 +51,19 @@ Example:
                  }
               }
            }
-
+```
 ## Implementing a Record Field
 Specify the type of field and `loaderFunction`
-
+```typescript
     iduser: {
         text: strings.user,
         type: 'record',
         recordType: 'User',
         loaderFunction: User.suggestionLoader()
     }
-
+```
 Implement loader function:
-
+```typescript
         /**
          * Gets the suggestion loader
          * @returns {*}
@@ -85,17 +85,18 @@ Implement loader function:
                 });
             }
         }
-
+```
 ## Form Creation
 You can manipulate the automatic creation of the record's form by declaring one of this two methods:
 - `onFormCreating(form: DataRecordFormItem)` Occurs before filling form items
 - `onFormCreated(form: DataRecordFormItem)` Occurs after filling form items
 
 Example:
-
+```typescript
     onFormCreated(form: DataRecordFormItem){
 
       // Change color of iduser
       form.byName('iduser').style.css('background', 'red');
 
     }
+```
