@@ -1,15 +1,16 @@
-## Naming the Item
+## Name & Icon of the Item
 ```typescript
 getName(): string{
   return "Item 1"
 }
-```
-## Assigning an Icon for the Item
-```typescript
+
 getIcon(): IconItem{
   return IconItem.fileIcon()
 }
 
+/**
+ * Not currently in use
+ */
 getIcon32(): IconItem{
  return IconItem.standard(2, 1, 32)
 }
