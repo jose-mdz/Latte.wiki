@@ -31,13 +31,13 @@ Call for loading children
 
 ## Adding Buttons or Items for Actions
 
-    getItems(): Item{
-      return [
-        new ButtonItem("Do Something", null, () => {
-           alert("Doing Something!")
-        });
-      ];
-    }
+    getItems(): Item[]{
+            return [
+                new ButtonItem("DoSomething", null, () => {
+                    alert("Done")
+                })
+            ]
+        }
     
     getChildrenItems: Item[]{
        return [];
