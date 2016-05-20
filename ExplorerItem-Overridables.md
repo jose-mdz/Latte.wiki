@@ -7,7 +7,7 @@
 ## Assigning an Icon for the Item
 
     getIcon(): IconItem{
-      return IconItem.standard(2, 1)
+      return IconItem.fileIcon()
     }
 
     getIcon32(): IconItem{
