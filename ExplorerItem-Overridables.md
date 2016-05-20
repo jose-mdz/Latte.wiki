@@ -18,9 +18,9 @@
 Call for loading children
 
     getChildrenLoader(): RemoteCall<any>{
-      return House.loadPeople().withHandlers((people: Person[]) => {
-           for(var i in people){
-               this.children.add(new ExplorerPerson(people[i]));
+      return House.loadPeople().withHandlers((records: Person[]) => {
+           for(var i in records){
+               this.children.add(new MyExplorerItem(records[i]));
            }
       });
     }
