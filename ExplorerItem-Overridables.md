@@ -26,6 +26,10 @@ getIcon32(): IconItem{
 ## Loading Children
 Call for loading children
 ```typescript
+/**
+ * Gets the loader of children items
+ * @Override
+ */
 getChildrenLoader(): RemoteCall<any>{
   return House.loadPeople().withHandlers((records: Person[]) => {
     for(var i in records){
@@ -41,6 +45,10 @@ getChildrenLoader(): RemoteCall<any>{
 
 ## Adding Buttons or Items for Actions
 ```typescript
+/**
+ * Gets the items (actions) of the item
+ * @Override
+ */
 getItems(): Item[]{
   return [
     new ButtonItem("DoSomething", null, () => {
@@ -48,7 +56,11 @@ getItems(): Item[]{
     })
   ]
 }
-    
+
+/**
+ * Gets the items (actions) of the child items
+ * @Override
+ */
 getChildrenItems: Item[]{
   return [];
 }
@@ -58,6 +70,10 @@ getChildrenItems: Item[]{
 ## Columns for ListView
 Columns must match name of fields provided by the record's `getMetadata`
 ```typescript
+/**
+ * Gets the columns of the item
+ * @Override
+ */
 getColumns(): string[]{
   return ['name', 'age', 'height']
 }
@@ -66,6 +82,10 @@ getColumns(): string[]{
 
 **Custom column width**
 ```typescript
+/**
+ * Gets the width of columns
+ * @Override
+ */
 getColumnWithFor(name: string): number{
   if(name == "Height"){
     return 20
@@ -77,6 +97,10 @@ This example only sets a different column width for the "Name" column. In other 
 
 **Custom column `Item`**
 ```typescript
+/**
+ * Gets the items for columns. Default item is LabelItem.
+ * @Override
+ */
 getItemForColumn(name: string): Item{
   if(name == 'id'){
     return new ButtonItem("Delete")
@@ -90,6 +114,10 @@ This example creates a button item instead a typical label for the column.
 ## Item Deletion
 Boolean indicating if item is allowed to be deleted. Default value is **false**
 ```typescript
+/**
+ * Gets a value indicating if the item may be removed
+ * @Override
+ */
 getCanBeDeleted(): boolean{
   return false;
 }
@@ -97,6 +125,10 @@ getCanBeDeleted(): boolean{
 ## Showing a Detail View
 You may return a view who handles detail of the item when selected.
 ```typescript
+/**
+ * Gets the detail view of the item
+ * @Override
+ */
 getDetailView(): View{
   return new PersonView(this.person);
 }
@@ -104,11 +136,19 @@ getDetailView(): View{
 ## Modifying the TreeItem and ListViewItem
 The item automatically creates this items to represent them in the explorer, though you can change them in order to add further customization
 ```typescript
+/**
+ * Creates the TreeItem for this explorer item
+ * @Override
+ */
 createTreeItem(): TreeItem{
   var item = super.createTreeItem()
   item.css('background', 'red')
 }
 
+/**
+ * Creates the ListViewItem of this explorer item
+ * @Override
+ */
 createListViewItem(): ListViewItem{
   var item = super.createListViewItem()
   item.css('background', 'red')
