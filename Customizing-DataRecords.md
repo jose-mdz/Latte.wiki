@@ -50,6 +50,7 @@ getMetadata(): any{
   }
 }
 ```
+
 ## Implementing a Record Field
 Specify the type of field and `loaderFunction`
 ```typescript
@@ -101,5 +102,18 @@ onFormCreated(form: DataRecordFormItem){
   // Change color of iduser
   form.byName('iduser').style.css('background', 'red');
 
+}
+```
+
+## String Representation of a Field
+You may declare a property with the suffix `String` in order to retrieve a formatted value of the record when creating the form
+```typescript
+/**
+* Gets the formatted price
+*
+* @returns {string}
+*/
+get priceString():string {
+   return Culture.formatCurrency(this.price);
 }
 ```
