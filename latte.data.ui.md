@@ -1,5 +1,5 @@
-## DataRecordChildrenWidget
-This widget is very useful for showing lists of items. The constructor takes four optional arguments that allows you to specify how to load, add, edit and remove children of the record linked to the widget.
+## DataRecordChildrenView & DataRecordChildrenWidget
+This controls are useful for showing lists of items. The constructor takes four optional arguments that allows you to specify how to load, add, edit and remove children of the record linked to the widget.
 
 ```typescript
 var widget = new DataRecordChildrenWidget(
