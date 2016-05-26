@@ -1,9 +1,9 @@
 #Technologies
 You should be familiar with the following technologies:
 - Web Servers ([XAMPP](https://www.apachefriends.org/) will do just fine)
-- HTML5 / CSS3
-- Node.js (basics)
+- [Node.js](https://nodejs.org) (basics)
 - [TypeScript](http://typescriptlang.org)
+- HTML5 / CSS3
 
 #Setting up the Environment
 You should have this things installed:
