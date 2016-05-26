@@ -1,4 +1,4 @@
-Lets get started with a first project in Latte. At first, it may seem like a little work to get started with a project, but keep in mind once you know how to do it and what comes in reward, you will do it in seconds.
+Lets get started with a first project in Latte. At first, it may seem like a little work to get started with a project, but once you did it, you will be able to set up a new project in seconds.
 
 #Technologies
 You should be familiar with the following technologies:
