@@ -3,7 +3,7 @@ Lets get started with a first project in Latte. At first, it may seem like a lit
 #Technologies
 You should be familiar with the following technologies:
 - Web Servers ([XAMPP](https://www.apachefriends.org/) will do just fine)
-- [node.js](https://nodejs.org) (basics)
+- [Node.js](https://nodejs.org)
 - [TypeScript](http://typescriptlang.org)
 - [PHP](http://php.net)
 - [MySQL](http://mysql.org)
