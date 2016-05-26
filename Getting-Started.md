@@ -11,7 +11,8 @@ You should be familiar with the following technologies:
 
 #Setting up the Environment
 Make Sure you have this things installed on your machine
-- Web Server
+- Web Server (running [PHP](http://php.net))
+- [MySQL](http://mysql.org/download)
 - [node.js](https://nodejs.org) (basics)
 - Modules of [NPM](https://www.npmjs.com/)
   - [typescript](https://www.npmjs.com/package/typescript)
