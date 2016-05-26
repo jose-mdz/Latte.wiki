@@ -5,6 +5,8 @@ You should be familiar with the following technologies:
 - Web Servers ([XAMPP](https://www.apachefriends.org/) will do just fine)
 - [node.js](https://nodejs.org) (basics)
 - [TypeScript](http://typescriptlang.org)
+- [PHP](http://php.net)
+- [MySQL](http://mysql.org)
 - HTML5 / CSS3
 
 #Setting up the Environment
