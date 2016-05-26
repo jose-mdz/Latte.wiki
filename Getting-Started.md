@@ -1,23 +1,23 @@
+Lets get started with a first project in Latte. At first, it may seem like a little work to get started with a project, but keep in mind once you know how to do it and what comes in reward, you will do it in seconds.
+
 #Technologies
 You should be familiar with the following technologies:
 - Web Servers ([XAMPP](https://www.apachefriends.org/) will do just fine)
-- [Node.js](https://nodejs.org) (basics)
+- [node.js](https://nodejs.org) (basics)
 - [TypeScript](http://typescriptlang.org)
 - HTML5 / CSS3
 
 #Setting up the Environment
-You should have this things installed:
-- Apache (Or similar) / PHP / MySQL
-- Node.js
-- Modules of node.js
+Make Sure you have this things installed on your machine
+- Web Server
+- [node.js](https://nodejs.org) (basics)
+- Modules of [NPM](https://www.npmjs.com/)
   - [typescript](https://www.npmjs.com/package/typescript)
   - [mysql](https://www.npmjs.com/package/mysql)
   - [xlatte](https://www.npmjs.com/package/xlatte)
 
-###First, Download a copp
-###Preparing the Environment
-Latte projects are designed to run as a hole website. This means that you should have a local web server running, like Apache. We love [XAMPP](https://www.apachefriends.org/) for getting this done quickly.
-
-Although we use Apache on XAMPP, you could use any server that supports PHP.
-
-A typical 
+#Hello World!
+Of course the first project it's going to be a *Hello World* project.
+- Download a copy of [Latte](http://github.com/menendezpoo/Latte)
+- Rename directory from `Latte` to `HelloWorld`
+- Set up a site in your local web server to `HelloWorld/html`
