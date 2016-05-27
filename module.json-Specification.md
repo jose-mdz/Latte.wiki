@@ -12,6 +12,7 @@ This file goes inside a `module` directory and contains metadata about the modul
 |ts-include|array|TypeScript references for compiling
 |ua-include-css|array|CSS files to include app
 |ua-include-js|array|JavaScript files to include in app
+|ua-main|string|Specifies the TypeScript Main class
 |version|string|Version of the module
 
 #`after-make` and `before-make`
@@ -81,6 +82,9 @@ Array of CSS file paths to include along with module code.(relative to support/)
 
 #`ua-include-js`
 Array of JavaScript file paths to include along with module code.(relative to support/)
+
+#`ua-main`
+Specifies the Main class at TypeScript level. The default value for this field is `latte.Main`
 
 #`version`
 Version of the module
