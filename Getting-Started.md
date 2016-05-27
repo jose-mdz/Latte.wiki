@@ -23,7 +23,7 @@ Make Sure you have this things installed on your machine
 Of course the first project it's going to be a *Hello World* project.
 - Download a copy of [Latte](http://github.com/menendezpoo/Latte)
 - Rename directory from `Latte` to `HelloWorld`
-- Set up a site in your local web server to `HelloWorld/html`
+- Set up a site in your local web server to `HelloWorld/html` with name `http://hello.local`
 - Edit the file: `HelloWorld/latte/app/ts/Main.ts` and let it like this:
 ```typescript
 module latte {
@@ -45,3 +45,20 @@ module latte {
 
 }
 ```
+- Time to compile. Open a terminal, go to the directory `HelloWorld`
+- Enter `xlatte app`
+- If compilation is successful you should see no message.
+- Go to your browser and type `http://hello.local`
+- Open the console of your browser.
+- Be amazed by the console message `Hello World`
+
+Now, there's a lot going on on this first Hello World project.
+
+- Module Architecture
+- Remote Calling
+- latte.data Guide
+- latte.ui Guide
+- latte.element Guide
+
+
+
