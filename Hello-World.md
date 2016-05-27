@@ -74,14 +74,5 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
 ##Run
 - Go to your browser and type `http://hello.local`
 - Open the console of your browser.
-- Be amazed by the console message `Hello World`
-
-Now, there's a lot going on on this first Hello World project.
-
-- Module Architecture
-- Remote Calling
-- latte.data Guide
-- latte.ui Guide
-- latte.element Guide
-
+- **Be amazed by the console message** `Hello World`
 
