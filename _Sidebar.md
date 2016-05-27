@@ -37,7 +37,7 @@
 - TypeScript: Core Functions
 - TypeScript: TimeSpan
 - TypeScript: DateTime
-- PHP: LatteDocument
+- [PHP: LatteDocument](https://github.com/menendezpoo/Latte/wiki/LatteDocument)
 - [PHP: LatteModule](https://github.com/menendezpoo/Latte/wiki/LatteModule)
 
 **Specification**
