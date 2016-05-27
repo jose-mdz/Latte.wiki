@@ -22,6 +22,7 @@ The private side of the project contains all the source code of your project. Th
    📁 latte.element/
 ```
 
+Details about the content of these folders is specified in [Modules](https://github.com/menendezpoo/Latte/wiki/Modules)
 
 #Public Side of Project
 The public side of project contains all the files that are visible to the world, hence the `html` name of the folder. It's important to keep this directory clean to avoid having a mess of scripts.
