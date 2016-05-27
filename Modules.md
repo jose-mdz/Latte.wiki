@@ -3,7 +3,7 @@ Latte is designed to work by **modules**. Modules are pieces of code that serve 
 #Modules are Directories
 The **name** of the module is given by the directory of the module. By default, when you download Latte, a module named `app` is already created. You may create as many modules as you want.
 
-##Naming convention
+##Naming Convention
 Although you may name the module anyway you want, we recommend a `vendor.utility` format for the names of modules. For example, core modules of latte are called:
 
 - `latte`
