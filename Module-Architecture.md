@@ -11,12 +11,6 @@ The typical anatomy of a latte project looks like this:
 
 ##Private Side of Project
 The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. The typical anatomy of a latte module directory looks like this:
-- `module.name/`
-  - `lang/`
-  - `php/`
-  - `support/`
-  - `ts/`
-  - `module.json`
 ```
 📂 module/
    📁 lang/
@@ -66,4 +60,14 @@ For example, the release of the `latte.ui` module is in the directory:
            📄 es.js
    
 ```
+## xlatte.json
+The presence of this file is required for the *xlatte* tool and the contents should be as follow:
+```json
+{
+  "modules": "latte/",
+  "output": "html/latte/",
+  "output-url": "latte"
+}
+```
+Changing the values of this fields it's not yet well tested.
 
