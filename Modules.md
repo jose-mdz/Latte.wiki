@@ -9,6 +9,8 @@ $ cd /path/HelloWorld
 $ xlatte app
 ```
 
+No output will be thrown if a compiling succeeds.
+
 #Directory Structure of a Latte Project
 The typical anatomy of a latte project looks like this:
 ```
