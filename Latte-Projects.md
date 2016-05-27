@@ -33,7 +33,7 @@ A typical html folder of a Latte project would look like this:
    📁 latte/
    📄 index.php
 ```
-⛔**Do not manipulate contents of `html/latte/`**. You usually shouldn't have a reason to mess around with the `html/latte` folder. The *xlatte* tool will handle the comes and goes of this folder.
+⛔**Do not manipulate contents of `html/latte/`**. You usually shouldn't have a reason to mess around with this folder. The *xlatte* tool will handle the comes and goes of this folder and changing something in it may provoke in
 
 #xlatte.json
 The presence of this file is required for the *xlatte* tool and the contents should be as follow:
