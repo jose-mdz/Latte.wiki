@@ -6,6 +6,10 @@
 - [Language](https://github.com/menendezpoo/Latte/wiki/Language-Files)
 
 **latte.data**
+- Hello Data
+- DataLatte
+- DataRecords
+- Remote Calls
 - [DataRecords on TypeScript](https://github.com/menendezpoo/Latte/wiki/DataRecords-on-TypeScript)
 
 **latte.ui**
