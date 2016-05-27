@@ -34,15 +34,12 @@ module latte {
      */
     export class Main {
 
-
         /**
          * Start your program on the constructor.
          */
         constructor() {
             log("Hello World")
         }
-
-
 
     }
 
