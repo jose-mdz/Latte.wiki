@@ -1,1 +1,46 @@
 A latte project is delimited by the workspace of a website.
+
+#Directory Structure of a Latte Project
+The typical anatomy of a latte project looks like this:
+```
+📂 LatteProject/
+   📁 latte/        Private side of project
+   📁 html/         Public side of project
+   📄 xlatte.json   Metadata about the project
+```
+
+##Private Side of Project
+The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. The typical anatomy of a latte module directory looks like this:
+```
+📂 module/
+   📁 lang/
+   📁 php/
+   📁 support/
+   📁 ts/
+   📄 module.json
+```
+
+|Directory|Description
+|---|---
+|lang|Contains [Language Files](https://github.com/menendezpoo/Latte/wiki/Language-Files)
+|php|Contains PHP Classes
+|support|Contains mixed files like images or resources
+|ts|Contains TypeScript classes
+|[`module.json`](https://github.com/menendezpoo/Latte/wiki/module.json-Specification)|Metadata about module
+
+###Notes
+**lang/**. Keep in mind that **even if you are publishing your app in only one language** it's always recommended to use this way of coding because it makes the code cleaner and more maintainable.
+**php/** One class per file, named equal because of *autoloading*.
+**ts/** One class per file, named equal because of *autoloading*.
+
+
+##Public Side of Project
+The public side of project contains all the files that are visible to the world, hence the `html` name of the folder. It's important to keep this directory clean to avoid having a mess of scripts.
+
+A typical html folder of a Latte project would look like this:
+```
+📂 html/
+   📁 latte/
+   📄 index.php
+```
+You usually shouldn't have a reason to mess around with the `html/latte` folder. The *xlatte* tool will handle the comes and goes of this folder.
