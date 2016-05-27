@@ -1,1 +1,1 @@
-- ts/ folder: One class per file
+- ts/ folder: One class per file. Not following this guideline should lead to errors in compiling because of reference between classes.
