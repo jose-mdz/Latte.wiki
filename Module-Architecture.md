@@ -1,4 +1,7 @@
-Latte is designed to work by modules. Modules are pieces of code that serve specific purposes, like DLLs on Windows, Jars on Java and libraries in general. Modules can be independent or may have dependencies on other modules.
+Latte is designed to work by **modules**. Modules are pieces of code that serve specific purposes, like DLLs on Windows, Jars on Java and libraries in general. Modules can be independent or may have dependencies on other modules.
+
+#You Compile Modules
+By using the [xlatte](https://github.com/menendezpoo/xlatte) tool, you compile modules. Compilation should be done with the project
 
 #Directory Structure of a Latte Project
 The typical anatomy of a latte project looks like this:
