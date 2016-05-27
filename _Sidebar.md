@@ -38,4 +38,4 @@
 - [xlatte.json](https://github.com/menendezpoo/Latte/wiki/xlatte.json)
 
 **Pro Level**
-- Best Practices
+- [Best Practices](https://github.com/menendezpoo/Latte/wiki/Best-Practices)
