@@ -22,16 +22,17 @@ The private side of the project contains all the source code of your project. Th
 
 |Directory|Description
 |---|---
-|lang|Contains [Language Files](https://github.com/menendezpoo/Latte/wiki/Language-Files)
-|php|Contains PHP Classes
-|support|Contains mixed files like images or resources
-|ts|Contains TypeScript classes
+|`lang/`|Contains [Language Files](https://github.com/menendezpoo/Latte/wiki/Language-Files)
+|`php/`|Contains PHP Classes
+|`support/`|Contains mixed files like images or resources
+|`ts/`|Contains TypeScript classes
 |[`module.json`](https://github.com/menendezpoo/Latte/wiki/module.json-Specification)|Metadata about module
 
-###Notes
-**lang/**. Keep in mind that **even if you are publishing your app in only one language** it's always recommended to use this way of coding because it makes the code cleaner and more maintainable.
-**php/** One class per file, named equal because of *autoloading*.
-**ts/** One class per file, named equal because of *autoloading*.
+>**Notes**
+>
+> - **lang/**. Keep in mind that **even if you are publishing your app in only one language** it's always recommended to use this way of coding because it makes the code cleaner and more maintainable.
+> - **php/** One class per file, named equal because of *autoloading*.
+> - **ts/** One class per file, named equal because of *autoloading*.
 
 
 ##Public Side of Project
