@@ -1,0 +1,1 @@
+A latte project is delimited by the workspace of a website.
