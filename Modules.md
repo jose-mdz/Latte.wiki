@@ -1,6 +1,21 @@
 Latte is designed to work by **modules**. Modules are pieces of code that serve specific purposes, like DLLs on Windows, Jars on Java and libraries in general. Modules can be independent or may have dependencies on other modules.
 
-The **name** of the module is given by the folder containing the module. By default, when you download Latte, a module named `app` is already created. You may create as many modules as you want.
+#Modules are Directories
+The **name** of the module is given by the directory of the module. By default, when you download Latte, a module named `app` is already created. You may create as many modules as you want.
+
+##Naming convention
+Although you may name the module anyway you want, we recommend a `vendor.utility` format for the names of modules. For example, core modules of latte are called:
+
+- `latte`
+- `latte.data`
+- `latte.ui`
+- `latte.data.ui`
+- `latte.element`
+
+You may add your own modules as in:
+
+- `contoso.common`
+- `contoso.main`
 
 #You Compile Modules
 By using the [xlatte](https://github.com/menendezpoo/xlatte) tool, you compile modules. Compilation should be done with the project directory as the current working directory.
@@ -16,7 +31,7 @@ $ xlatte app
 
 
 
-##Releases Of Modules
+#Releases Of Modules
 The 📁`html/latte/releases` folder contains the compiled JavaScript and CSS files that modules need in order to run, along with other exports declared on [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification#release-export).
 
 For example, the release of the `latte.ui` module is in the directory:
