@@ -12,7 +12,7 @@ Although you may name the module anyway you want, we recommend a `vendor.utility
 - `latte.data.ui`
 - `latte.element`
 
-You may add your own modules as in:
+You may add your own modules as:
 
 - `contoso.common`
 - `contoso.main`
