@@ -33,7 +33,7 @@
 - Element
 - Binding
 
-**late**
+**latte**
 - TypeScript: Core Functions
 - TypeScript: TimeSpan
 - TypeSCript: DateTime
