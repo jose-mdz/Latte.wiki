@@ -9,7 +9,7 @@ The typical anatomy of a latte project looks like this:
    📄 xlatte.json   Metadata about the project
 ```
 
-##Private Side of Project
+#Private Side of Project
 The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. 
 
 |Directory|Description
@@ -27,7 +27,7 @@ The private side of the project contains all the source code of your project. Th
 > - **ts/** One class per file, named equal because of *autoloading*.
 
 
-##Public Side of Project
+#Public Side of Project
 The public side of project contains all the files that are visible to the world, hence the `html` name of the folder. It's important to keep this directory clean to avoid having a mess of scripts.
 
 A typical html folder of a Latte project would look like this:
@@ -38,7 +38,7 @@ A typical html folder of a Latte project would look like this:
 ```
 You usually shouldn't have a reason to mess around with the `html/latte` folder. The *xlatte* tool will handle the comes and goes of this folder.
 
-## xlatte.json
+# xlatte.json
 The presence of this file is required for the *xlatte* tool and the contents should be as follow:
 ```json
 {
