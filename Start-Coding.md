@@ -23,7 +23,7 @@ $doc = new LatteDocument();
 Line by line:
 
 **Include DataLatte**
-- This include should be on all your PHP scripts living outside a [Module](https://github.com/menendezpoo/Latte/wiki/Modules). This initializes Latte itself.
+- This include should be on all your PHP scripts living outside a [Module](https://github.com/menendezpoo/Latte/wiki/Modules). This script initializes Latte itself.
 
 **Load App**
 - This line uses the `loadMain` method of the [LatteModule](https://github.com/menendezpoo/Latte/wiki/LatteModule) class. This method actually loads the module (and its dependencies) and sets it as the start point of loading for your code.
