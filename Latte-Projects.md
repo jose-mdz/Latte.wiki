@@ -44,3 +44,14 @@ A typical html folder of a Latte project would look like this:
    📄 index.php
 ```
 You usually shouldn't have a reason to mess around with the `html/latte` folder. The *xlatte* tool will handle the comes and goes of this folder.
+
+## xlatte.json
+The presence of this file is required for the *xlatte* tool and the contents should be as follow:
+```json
+{
+  "modules": "latte/",
+  "output": "html/latte/",
+  "output-url": "latte"
+}
+```
+Changing the values of this fields it's not yet well tested.
