@@ -8,7 +8,7 @@ You should be familiar with the following technologies:
 - [HTML5](https://w3.org/TR/html5/) / [CSS3](https://www.w3.org/standards/techs/css)
 
 #Setting up the Environment
-Make Sure you have this things installed on your machine
+Make Sure you have this things installed on your machine:
 - Web Server (running [PHP](http://php.net))
 - [MySQL](http://mysql.org/download)
 - [node.js](https://nodejs.org)
