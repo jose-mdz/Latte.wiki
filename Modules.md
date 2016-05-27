@@ -1,5 +1,7 @@
 Latte is designed to work by **modules**. Modules are pieces of code that serve specific purposes, like DLLs on Windows, Jars on Java and libraries in general. Modules can be independent or may have dependencies on other modules.
 
+The **name** of the module is given by the folder containing the module. By default, when you download Latte, a module named `app` is already created. You may create as many modules as you want.
+
 #You Compile Modules
 By using the [xlatte](https://github.com/menendezpoo/xlatte) tool, you compile modules. Compilation should be done with the project directory as the current working directory.
 
