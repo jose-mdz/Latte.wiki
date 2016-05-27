@@ -5,7 +5,7 @@ You should be familiar with the following technologies:
 - [TypeScript](http://typescriptlang.org)
 - [PHP](http://php.net)
 - [MySQL](http://mysql.org)
-- HTML5 / CSS3
+- [HTML5](https://w3.org/TR/html5/) / [CSS3](https://www.w3.org/standards/techs/css)
 
 #Setting up the Environment
 Make Sure you have this things installed on your machine
