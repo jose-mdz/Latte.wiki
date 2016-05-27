@@ -10,8 +10,17 @@ The typical anatomy of a latte project looks like this:
 ```
 
 #Private Side of Project
-The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. 
+The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. A typical `latte/` folder would look like this:
 
+```
+📂 latte/
+   📁 app/
+   📁 latte/
+   📁 latte.data/
+   📁 latte.ui/
+   📁 latte.data.ui/
+   📁 latte.element/
+```
 
 
 #Public Side of Project
