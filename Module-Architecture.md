@@ -30,8 +30,8 @@ The private side of the project contains all the source code of your project. Th
 
 ###Notes
 **lang/**. Keep in mind that **even if you are publishing your app in only one language** it's always recommended to use this way of coding because it makes the code cleaner and more maintainable.
-**php/**.One class per file, named equal because of *autoloading*.
-**ts/**.One class per file, named equal because of *autoloading*.
+**php/** One class per file, named equal because of *autoloading*.
+**ts/** One class per file, named equal because of *autoloading*.
 
 
 ##Public Side of Project
