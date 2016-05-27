@@ -69,7 +69,7 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
 #My Hosts
 127.0.0.1     hello.local
 ```
->**Important**: Altering your *hosts* file require administrative privileges and do it at your own risk.
+>**Important**: Altering your *hosts* file requires administrative privileges and do it at your own risk.
 
 ##Run
 - Go to your browser and type `http://hello.local`
