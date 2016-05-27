@@ -10,6 +10,8 @@ This file goes inside a `module` directory and contains metadata about the modul
 |release-export|array|Array of file paths to export along with compiled code (relative to `support/`)
 |records|array|Array of names of database tables you want to use as records in the module.
 |ts-include|array|Array of files paths to include as reference when compiling TypeScript (relative to `support/`)
+|ua-include-css|array|Array of CSS file paths to include along with module code.(relative to `support/`)
+|ua-include-js|array|Array of JavaScript file paths to include along with module code.(relative to `support/`)
 |version|string|Version of the module
 
 #Connection
