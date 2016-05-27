@@ -1,0 +1,1 @@
+This class handles creation of HTML content on a structured way.
