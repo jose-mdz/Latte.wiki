@@ -11,7 +11,7 @@ You should be familiar with the following technologies:
 Make Sure you have this things installed on your machine
 - Web Server (running [PHP](http://php.net))
 - [MySQL](http://mysql.org/download)
-- [node.js](https://nodejs.org) (basics)
+- [node.js](https://nodejs.org)
 - Modules of [NPM](https://www.npmjs.com/)
   - [typescript](https://www.npmjs.com/package/typescript)
   - [mysql](https://www.npmjs.com/package/mysql)
