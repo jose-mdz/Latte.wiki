@@ -1,0 +1,1 @@
+LatteModule is the class in charge of managing loaded modules on the app.
