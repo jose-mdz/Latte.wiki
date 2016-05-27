@@ -2,9 +2,12 @@ Latte is designed to work by modules. Modules are pieces of code that serve spec
 
 #Directory Structure of a Latte Project
 The typical anatomy of a latte project looks like this:
-- `LatteProject/`
-  - `latte/` Private side of project
-  - `html/`  Public side of project
+```
+📂 LatteProject/
+   📁 latte/        Private side of project
+   📁 html/         Public side of project
+   📄 xlatte.json   Metadata about the project
+```
 
 ##Private Side of Project
 The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. The typical anatomy of a latte module directory looks like this:
@@ -14,6 +17,14 @@ The private side of the project contains all the source code of your project. Th
   - `support/`
   - `ts/`
   - `module.json`
+```
+📂 module/
+   📁 lang/
+   📁 php/
+   📁 support/
+   📁 ts/
+   📄 module.json
+```
 
 ### `lang` directory
 This directory contains [Language Files](https://github.com/menendezpoo/Latte/wiki/Language-Files). Keep in mind that **even if you are publishing your app in only one language** it's always recommended to use this way of coding because it makes the code cleaner and more maintainable.
