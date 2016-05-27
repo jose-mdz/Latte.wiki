@@ -1,4 +1,4 @@
-Latte supports natively use of multiple languages. Even if you are publishing your app **in only one language, it's always recommended** to use this way of coding because it makes the code cleaner and more maintainable.
+Latte supports natively use of multiple languages. **Even if you are publishing your app in only one language**, it's *highly recommended* to use this way of coding because it makes the code cleaner and more maintainable.
 
 #Language Files
 Language files belong in the `module/lang/` folder of your module. It contains the strings of your app in each language. For example, an app with English, French and Spanish translations would look like this:
