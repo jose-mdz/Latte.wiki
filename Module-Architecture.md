@@ -1,6 +1,6 @@
 Latte is designed to work by modules. Modules are pieces of code that serve specific purposes, like DLLs on Windows, Jars on Java and libraries in general. Modules can be independent or may have dependencies on other modules.
 
-#Directory structure of a Latte Project
+#Directory Structure of a Latte Project
 The typical anatomy of a latte project looks like this:
 - `LatteProject/`
   - `latte/` Private side of project
@@ -29,3 +29,79 @@ This directory contains all your TypeScript source code classes. Although we sug
 
 ### `module.json` file
 The [`module.json`](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file contains metadata about the module
+
+##Public Side of Project
+The public side of project contains all the files that are visible to the world, hence the `html` name of the folder. It's important to keep this directory clean to avoid having a mess of scripts.
+
+A typical html folder of a Latte project would look like this:
+```
+📂 html/
+   📁 latte/
+   📄 index.php
+```
+You usually shouldn't have a reason to mess around with the `html/latte` folder. The *xlatte* tool will handle the comes and goes of this folder.
+
+##Releases Of Modules
+The 📁`latte/` folder contains the compiled JavaScript and CSS files that modules need in order to run, along with other exports declared on [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
+
+For example, the release of the `latte.ui` module is in the directory:
+```
+📂 html/
+   📂 latte/
+     📂 releases/
+        📂 latte.ui/
+           📄 latte.ui.js
+           📄 en.js
+           📄 es.js
+   
+```
+
+###Pro Tip: Avoid Messy Scripts
+Let's say you have an awesome-script.php file that handles a very specific task on your project.
+
+Don't do this:
+```
+📂 html/
+   📁 latte/
+   📄 awesome-script.php
+   📄 index.php
+```
+
+Because you'll end up with this:
+```
+📂 html/
+   📁 latte/
+   📄 awesome-script.php
+   📄 another-super-most-awesome-script.php
+   📄 handle-something.php
+   📄 index.php
+   📄 other-business-stuff.php
+   📄 test-1.php
+   📄 test-2.php
+```
+
+This kind of workspaces are difficult to maintain. Instead, make use of the `release-export` field of the [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file, and place it under your module code, like this:
+
+```
+📂 html/
+   📁 latte/releases/my-module/support/actions/📄awesome-script.php
+   📄 index.php
+```
+
+This way, your project looks still like this:
+```
+📂 html/
+   📁 latte/
+   📄 index.php
+```
+
+Only place scripts that are of true global usage, like this:
+```
+📂 html/
+   📁 latte/
+   📄 index.php
+   📄 logout.php
+   📄 login.php
+   📄 main.php
+```
+This way your project will be less cluttered and more maintainable.
