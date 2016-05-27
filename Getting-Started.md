@@ -24,3 +24,27 @@ Of course the first project it's going to be a *Hello World* project.
 - Download a copy of [Latte](http://github.com/menendezpoo/Latte)
 - Rename directory from `Latte` to `HelloWorld`
 - Set up a site in your local web server to `HelloWorld/html`
+- Edit the file: `HelloWorld/latte/app/ts/Main.ts` and let it like this:
+```typescript
+module latte {
+
+    /**
+     * Main Class
+     * Your app starts here.
+     */
+    export class Main {
+
+
+        /**
+         * Start your program on the constructor.
+         */
+        constructor() {
+            log("Hello.")
+        }
+
+
+
+    }
+
+}
+```
