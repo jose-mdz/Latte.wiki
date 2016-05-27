@@ -10,15 +10,7 @@ The typical anatomy of a latte project looks like this:
 ```
 
 ##Private Side of Project
-The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. The typical anatomy of a latte module directory looks like this:
-```
-📂 module/
-   📁 lang/
-   📁 php/
-   📁 support/
-   📁 ts/
-   📄 module.json
-```
+The private side of the project contains all the source code of your project. The`latte` folder may contain **only module** directories. 
 
 |Directory|Description
 |---|---
