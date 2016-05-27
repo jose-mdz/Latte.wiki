@@ -15,3 +15,4 @@
 
 **Specification**
 - [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification)
+- [xlatte.json](https://github.com/menendezpoo/Latte/wiki/xlatte.json)
