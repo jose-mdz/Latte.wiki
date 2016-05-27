@@ -17,7 +17,7 @@ $ xlatte app
 
 
 ##Releases Of Modules
-The 📁`latte/` folder contains the compiled JavaScript and CSS files that modules need in order to run, along with other exports declared on [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
+The 📁`html/latte/releases` folder contains the compiled JavaScript and CSS files that modules need in order to run, along with other exports declared on [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
 
 For example, the release of the `latte.ui` module is in the directory:
 ```
