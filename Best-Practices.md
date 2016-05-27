@@ -1,0 +1,1 @@
+- ts/ folder: One class per file
