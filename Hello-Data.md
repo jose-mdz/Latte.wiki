@@ -97,6 +97,15 @@ module latte{
 - Then it assigns the attributes to the object.
 - It calls the `save()` method to store the person record.
 
+##Give it a try
+- Compile the module
+- Go to your browser (http://contacts.local)
+- Open the console
+- Type the following command
+```javascript
+> latte.Person.create('John', 'Smith')
+```
+
 #Time to Write SQL
 - Go to the `Person.php` file and leave it like this:
 ```php
