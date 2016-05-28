@@ -97,7 +97,7 @@ module latte{
 - Then it assigns the attributes to the object.
 - It calls the `save()` method to store the person record.
 
-##Give it a try
+##Give It a Try
 - Compile the module
 - Go to your browser (http://contacts.local)
 - Open the console
@@ -138,3 +138,14 @@ Although you only added one method, there is a log going on here:
 - You are passing a `SELECT * FROM person` SQL statement to a method.
 - The method you are invoking is called `arrayOf`. 
 - This literally means, retrieve all rows in `person` table, converted to `Person` objects.
+
+##Give It a Try
+- Compile the module
+- Go to your browser (http://contacts.local)
+- Open the console
+- Type the following command
+```javascript
+> latte.Person.catalog().send(function(d){console.log(d)})
+```
+
+[TODO: Finish this]
