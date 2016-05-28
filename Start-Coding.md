@@ -2,7 +2,7 @@ Now that you know the basics of how Latte Works, you may get your hands to work:
 
 #Where to Start?
 
-##Start at `index.php`
+##Server Starts at `index.php`
 The best place to start may be the `index.php` file. The default contents of this files are something like this:
 
 ```php
@@ -33,4 +33,4 @@ Line by line:
 **Create the Document**
 - This line creates a [LatteDocument](https://github.com/menendezpoo/Latte/wiki/LatteDocument) object. This object is in charge of rendering HTML content to the output. The reason you don't see any indication of output rendering is because by default, this class echoes the HTML content when destroyed in memory (at the very end of the script).
 
-##Next: `Main.ts`
+##Client Starts at `Main.ts`
