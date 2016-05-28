@@ -41,3 +41,5 @@ Following the same methodology you did in [Hello World](https://github.com/menen
   ]
 }
 ```
+**❗️ Dont forget adjust the settings on `connection` to match the connection to your database**
+
