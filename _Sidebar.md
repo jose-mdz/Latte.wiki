@@ -4,6 +4,7 @@
 - [Projects](https://github.com/menendezpoo/Latte/wiki/Latte-Projects)
 - [Modules](https://github.com/menendezpoo/Latte/wiki/Modules)
 - [Language](https://github.com/menendezpoo/Latte/wiki/Language-Files)
+- [Start Coding](https://github.com/menendezpoo/Latte/wiki/Start-Coding)
 
 **latte.data**
 - [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data)
