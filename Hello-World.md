@@ -64,7 +64,7 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
 </VirtualHost>
 ```
 > **Important**: This configuration is not all the same in all Apache2 versions.
-> Please refer to https://httpd.apache.org/ to have further information on this.
+> <br>Please refer to https://httpd.apache.org/ to have further information on this.
 
 - Now you have to edit your hosts file, and add the `hello.local`
 - Windows: `C:\Windows\System32\drivers\etc\hosts`
