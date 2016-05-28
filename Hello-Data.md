@@ -43,3 +43,21 @@ Following the same methodology you did in [Hello World](https://github.com/menen
 ```
 **❗️ Dont forget adjust the settings on `connection` to match the connection to your database**
 
+#Compile
+- Take a look to your `app` module files. They should look like this:
+```
+📂 app/
+   📁 ts/
+        📄 Main.ts
+   📄 module.json
+```
+- Go to your terminal and compile the module.
+- If compilation is successful, when you return to your IDE you will notice that some folders were created.
+```
+📂 module/
+   📁 php/📄 Person.php
+   📁 support/
+   📁 ts/ 📁 Records/📄 Person.ts
+        📄 Main.ts
+   📄 module.json
+```
