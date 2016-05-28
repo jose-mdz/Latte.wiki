@@ -1,1 +1,43 @@
-TODO
+This tutorial will guide you to have a good idea how to manage data with Latte, and we are sure you will find it extremely interesting.
+
+#Set Up Project
+Following the same methodology you did in [Hello World](https://github.com/menendezpoo/Latte/wiki/Hello-World) set up a project named `Contacts` on the url `http://contacts.local`.
+
+#Create Contacts Database
+- Go to your favorite MySQL tool and create a database named `contacts`
+- Create a table named `person` with the following specification:
+
+|Field|Type|Extra
+|---|---|---
+|idperson|int|auto_increment
+|name|varchar(128)|
+|lastname|varchar(128)|
+|birth|date|
+|phone|varchar(128)|
+|cellphone|varchar(128)|
+|email|varchar(128)|
+
+**❗️ Dont forget to make the `idperson` field auto-incremental**
+
+#Declare your intentions in `module.json`
+- Go to the `/Contacts/latte/app/module.json` file
+- Leave it like this:
+```json
+{
+
+  "connection": {
+    "host": "localhost",
+    "user": "root",
+    "password" : "your_password",
+    "database": "contacts"
+  },
+
+  "records": [
+    "Person"
+  ],
+
+  "module-include":[
+    "latte.data"
+  ]
+}
+```
