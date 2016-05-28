@@ -147,5 +147,6 @@ Although you only added one method, there is a log going on here:
 ```javascript
 > latte.Person.catalog().send(function(d){console.log(d)})
 ```
+The result on the console should be an array of one element, the `Person` object we just inserted.
 
 [TODO: Finish this]
