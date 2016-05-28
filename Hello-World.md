@@ -33,6 +33,10 @@ module latte {
 ##Compile `app` module
 - Open a terminal, go to the directory `HelloWorld`
 - Enter `xlatte app`
+```
+$ cd /path/HelloWorld
+$ xlatte app
+```
 - If compilation is successful you should see no message.
 
 ##Set up http://hello.local
