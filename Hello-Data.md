@@ -105,6 +105,10 @@ module latte{
 ```javascript
 > latte.Person.create('John', 'Smith')
 ```
+- Go to your MySQL client and check the contents of the `person` table.
+- Yeah. It was that easy.
+> **Security Concern*** Never use this code on production.
+> <br>Further reading this documentation will teach you how to secure your records.
 
 #Time to Write SQL
 - Go to the `Person.php` file and leave it like this:
