@@ -19,7 +19,7 @@ Following the same methodology you did in [Hello World](https://github.com/menen
 
 **❗️ Dont forget to make the `idperson` field auto-incremental**
 
-#Declare your intentions in `module.json`
+#Update `module.json`
 - Go to the `/Contacts/latte/app/module.json` file
 - Leave it like this:
 ```json
