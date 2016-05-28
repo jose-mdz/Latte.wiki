@@ -63,7 +63,8 @@ Following the same methodology you did in [Hello World](https://github.com/menen
 ```
 Ignore the `support/` directory for now. You can see that the *xlatte* tool generated two important files: `Person.php` and `Person.ts`. These files are ready for you to start typing code!
 
-First go to the `Person.php` file and leave it like this:
+#Time to Write SQL
+- Go to the `Person.php` file and leave it like this:
 ```php
 <?php
 /**
