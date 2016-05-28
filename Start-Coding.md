@@ -55,7 +55,9 @@ module latte {
 
 }
 ```
-You might think this doesn't do much... and you might be just right. The `app` module is a pre-built module for you to jumpstart coding as soon as possible. When you set up your project, if you see a blank page, turn on your console and see the `Hello` message, you will know that the project is ready to start further development.
+You might think this doesn't do much... and you might be just right. 
+
+The `app` module is a pre-built module for you to jumpstart coding as soon as possible. When you set up your project, if you see a blank page, turn on your console and see the `Hello` message, you will know that the project is ready to start further development.
 
 ##Start Adding Classes
 The best way to write code for your app is to create additional classes to complete your app. 
