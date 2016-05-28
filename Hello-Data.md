@@ -83,3 +83,10 @@ class Person extends personBase{
 
 }
 ```
+Although you only added one method, there is a log going on here:
+- The function `catalog` is declared as **static**
+- There is a `@remote` marker in the doc of the method. This lets Latte know that the method can be called from the client.
+- You are making a call to a class named `DL`. DL is sugar for `DataLatte`.
+- You are passing a `SELECT * FROM person` SQL statement to a method.
+- The method you are invoking is called `arrayOf`. 
+- This literally means, retrieve all rows in `person` table, converted to `Person` objects.
