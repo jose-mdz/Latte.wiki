@@ -6,13 +6,13 @@
 - [Language](https://github.com/menendezpoo/Latte/wiki/Language-Files)
 
 **latte.data**
-- Hello Data
+- [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data)
 - DataLatte
 - DataRecords
 - Remote Calls
 
 **latte.ui**
-- Hello UI
+- [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI)
 - Items
 - Views
 - Overlays
@@ -28,7 +28,7 @@
 - [DataRecords on TypeScript](https://github.com/menendezpoo/Latte/wiki/DataRecords-on-TypeScript)
 
 **latte.element**
-- Hello Element
+- [Hello Element](https://github.com/menendezpoo/Latte/wiki/Hello-Element)
 - General Mechanichs
 - Element
 - Binding
