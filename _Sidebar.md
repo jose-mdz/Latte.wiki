@@ -10,7 +10,7 @@
 - [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data)
 - DataLatte
 - DataRecords
-- Remote Calls
+- [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls)
 
 **latte.ui**
 - [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI)
