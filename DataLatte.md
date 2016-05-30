@@ -211,7 +211,7 @@ echo $product->stock->qty;
 ```
 Or you may retrieve the product with the attached values of `stock` and `purchase`:
 ```php
-// Get product with *stock* and **purchase** entry
+// Get product with *stock* and *purchase* entry
 $product = DL::oneOf('Product, Stock, Purchase', "
   SELECT *
   FROM product
