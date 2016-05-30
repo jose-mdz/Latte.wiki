@@ -44,6 +44,17 @@ When you compile your module with a records declaration, `xlatte` will look for 
 - For **PHP**, files will be created on the `latte/module/php` folder.
 - For **TypeScript**, files will be created on the `latte/module/ts/records` folder, because there is usually much more logic than the one of Records in the client side.
 
+Both of the files contain an empty definition of a class named like the record, and both of them inherits from a base class which inherits from `DataRecord`. 
+
+For example, the PHP file for the `Product` record should look like this:
+```php
+class Product extends productBase{
+
+}
+```
+Here, `productBase` is also a class automatically created by Latte where additional information about the record is placed, like the fields it contains, the keys and the name of the auto-incremental field.
+
+
 #Records in PHP
 The records in PHP are generated directly on the `latte/module/php` folder.
 
