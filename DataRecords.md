@@ -13,6 +13,10 @@ The examples on this page assume you have a table named **product** with the fol
 |tag|varchar(128)|
 |price|float|
 
+#Auto Incremental Values
+In order to work, all tables you declare as records for Latte should have an auto-increment unique key.
+At the moment latte will not throw a warning when an auto-increment key is not present in the table, but the behavior of the record will be erroneous. 
+
 #Declaring Records in `module.json`
 In order to have your records under the management of Latte, you should declare them in the [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
 
@@ -52,7 +56,7 @@ class Product extends productBase{
 
 }
 ```
-Here, `productBase` is also a class automatically created by Latte where additional information about the record is placed, like the fields it contains, the keys and the name of the auto-incremental field.
+Here, `productBase` is also a class automatically created by Latte where additional information about the record is placed, like the fields it contains, the keys and the name of the auto-incremental field. It extends `DataRecord` which is the base class for all Latte Records.
 
 
 #Records in PHP
