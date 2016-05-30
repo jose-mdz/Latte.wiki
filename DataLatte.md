@@ -107,7 +107,7 @@ If the query returned no result, the returned value will be `null`.
 $product = DL::oneOf('Product', "
   SELECT *
   FROM product
-  WHERE id = 1981
+  WHERE idproduct = 1981
 ");
 
 // Change price
@@ -181,6 +181,48 @@ For example, lets assume that additional to the product table, you have the foll
 
 **Table `stock`**
 
+|Field|Type|Extra
+|---|---|---
+|idstock|int|auto_increment
+|idproduct|int|
+|qty|float|
+
+
+**Table `purchase`**
+|Field|Type|Extra
+|---|---|---
+|idpurchase|int|auto_increment
+|idproduct|int|
+|qty|float|
+
+You may retrieve the product with the attached values of `stock` and `purchase` like this:
+```php
+// Get product with *stock* entry
+$product = DL::oneOf('Product, Stock', "
+  SELECT *
+  FROM product
+    INNER JOIN stock USING (idproduct)
+  WHERE idproduct = 1981
+");
+
+// Echo the amount of stock
+echo $product->stock->qty;
+```
+```php
+// Get product with *stock* and **purchase** entry
+$product = DL::oneOf('Product, Stock, Purchase', "
+  SELECT *
+  FROM product
+    INNER JOIN stock USING (idproduct)
+    INNER JOIN purchase USING (idproduct)
+  WHERE idproduct = 1981
+");
+
+// Now product has two properties: stock and purchase
+echo $product->stock->qty;
+echo $product->purchase->qty;
+
+```
 
 ##The `#COLUMNS` Wildcard
 #Date and Time Utils
