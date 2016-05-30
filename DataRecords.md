@@ -16,6 +16,17 @@ The examples on this page assume you have a table named **product** with the fol
 #Declaring Records in `module.json`
 In order to have your records under the management of Latte, you should declare them in the [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
 
+A typical declaration of records should look like:
+```json
+"records" : [
+  "Product",
+  "Purchase",
+  "Stock"
+]
+```
+
+Use the names you want the final records to have.
+
 #Records in PHP
 The records in PHP are generated directly on the `latte/module/php` folder.
 ##`insert()`, `update()`, and `save()`
