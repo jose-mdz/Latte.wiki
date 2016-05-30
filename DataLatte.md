@@ -243,4 +243,39 @@ echo $product->s->qty;
 ```
 
 ##The `#COLUMNS` Wildcard
+When retrieving information from multiple tables, values can get crossed. Specifying value by value may be a hard task, that's why `DataLatte` will recognize the `#COLUMNS` wildcard inside your SQL query to replace it for a value by value select.
+
+For example:
+```php
+/*
+ Since both of the tables *stock* and *purchase* have a field named *qty*, 
+ the value will be crossed. Using #COLUMNS will solve this issue.
+ */
+$product = DL::oneOf('Product, Stock, Purchase', "
+  SELECT #COLUMNS
+  FROM product
+    INNER JOIN stock USING (idproduct)
+    INNER JOIN purchase USING (idproduct)
+  WHERE idproduct = 1981
+");
+```
+Before the SQL statement is submitted to the database, the `#COLUMNS` wildcard will be 
+replaced for the field by field listing as follows:
+```mysql
+SELECT 
+  product.idproduct AS 'product.idproduct',
+  product.name AS 'product.name',
+  product.tag AS 'product.tag',
+  product.price AS 'product.price',
+  stock.idstock AS 'stock.idstock',
+  stock.idproduct AS 'stock.idproduct',
+  stock.qty AS 'stock.qty',
+  purchase.idpurchase AS 'purchase.idpurchase',
+  purchase.idproduct AS 'purchase.idproduct',
+  purchase.qty AS 'purchase.qty'
+FROM product
+  INNER JOIN stock USING (idproduct)
+  INNER JOIN purchase USING (idproduct)
+WHERE idproduct = 1981
+```
 #Date and Time Utils
