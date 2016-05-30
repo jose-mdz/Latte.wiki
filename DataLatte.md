@@ -112,7 +112,7 @@ This method works just like `oneOf`, but returning an array of the specified rec
 If the query returned no result, an **empty array** will be returned.
 ```php
 // Retrieve red products
-$products = DL::oneOf('Product', "
+$products = DL::arrayOf('Product', "
   SELECT *
   FROM product
   WHERE tag = 'red'
@@ -132,6 +132,36 @@ foreach($products as $product){
 ```
 
 ##`pageOf`
+This is a little more sophisticated method that helps to get paginated data. You submit a regular select statement and `DataLatte` will modify a little about your query to make it paginated. 
+You should pass the following arguments:
+- `className`. Name of the class of records you want to retrieve.
+- `query`. SQL statement for retrieving
+
+The result of calling this method is an array containing the following data:
+- `records`. Actual array of records of current page.
+- `recordcount`. Count of records in listing
+- `page`. Page index of this result (First page is 1).
+- `pages`. Total of pages in this result.
+
+For example, lets assume that the product list is way to large to retrieve in only one query to the database. It's a bad idea to ask for all products since server memory may become short:
+```php
+// Asking for all products is inefficient
+$products = DL::arrayOf('Product', "SELECT * FROM product");
+```
+You should better ask for a segment of products:
+```php
+
+// Asking for the first page  (50 products per page)
+$products = DL::pageOf('Product', "SELECT * FROM product", 1, 50);
+
+// Asking for the second page (30 products per page)
+$products = DL::pageOf('Product', "SELECT * FROM product", 2, 30);
+
+```
+
+**How `DataLatte` does it?**
+It inserts the `SQL_CALC_FOUND_ROWS` flag after the `SELECT` keyword, it also appends `LIMIT` and `OFFSET` statements at the end to delimit which rows to retrieve.
+
 ##Retrieving Records With Linked Objects
 ##The `#COLUMNS` Wildcard
 #Date and Time Utils
