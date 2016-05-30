@@ -84,6 +84,7 @@ These are the only types of arguments accepted:
 
 ###Returning Values
 The same values can be returned, additionally:
+
 |PHP Type| Converted to TypeScript Type
 |---|---
 |DataRecord|DataRecord
