@@ -70,4 +70,21 @@ For example, the release of the `latte.ui` module is in the directory:
    
 ```
 
+#TypeScript Single Namespace
+All the code in TypeScript is recommended to be programmed under the namespace `latte`. This allows you to reference your code without mentioning the module where its placed, but also gives you the responsibility to program choosing very carefully the names of your classes.
 
+To make a class part of the ´latte´ module declare it like the following example:
+```typescript
+/*
+ * Declare latte module
+ */
+module latte {
+
+    export class MyClass {
+
+    }
+
+}
+```
+
+ 
