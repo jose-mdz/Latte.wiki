@@ -227,7 +227,7 @@ echo $product->purchase->qty;
 ```
 In the examples above, Latte decided the name for the properties of attached objects, by converting the record name to the name of the table the record represents. 
 
-You can specify the name of the variable on the object by specifying the name after the record name. This also implies the SQL should have the name of the alias implied:
+You can *specify the name of the variable* on the object by specifying the name after the record name. This also implies the table mention in SQL should have the *same name* of the alias implied:
 
 ```php
 // Get product with *stock* entry
