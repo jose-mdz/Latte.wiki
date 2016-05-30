@@ -206,15 +206,15 @@ class Product extends productBase{
 }
 ```
 
-## Triggers & Flow
-You can also use overriding to handle triggers on insert, update and delete of records. 
+## Triggers: Preventers and Reactors
+You can also use overriding to prevent and react to inserts, updates and deletes of your records.
 
-|Insert|Update|Delete
-|---|---|---
-|onSaving()|onSaving()|
-|onInserting()|onUpdating()|onDeleting()
-|onInsert()|onUpdate()|onDelete()
-|onSave()|onSave()|
+|Action|Insert|Update|Delete
+|---|---|---|---
+|Prevent|`onSaving()`|`onSaving()`|
+|Prevent|`onInserting()`|`onUpdating()`|`onDeleting()`
+|React|`onInsert()`|`onUpdate()`|`onDelete()`
+|React|`onSave()`|`onSave()`|
 
 ### Prevention
 The following methods can be overridden to *prepare or prevent* the insertion, update or deletion of records:
@@ -244,3 +244,27 @@ class Product extends productBase{
 }
 ```
 
+### Reaction
+You can override this methods to react after the action has happened and confirmed.
+
+```php
+class Purchase extends purchaseBase{
+  
+  // ... Class Code
+
+  /*
+   * @Override
+   */
+  public function onInsert(){
+   
+    // Update stock list
+    DL::update("
+      UPDATE stock 
+      SET qty = qty - $this->qty 
+      WHERE idproduct = $this->idproduct
+    ");
+
+  }
+
+}
+```
