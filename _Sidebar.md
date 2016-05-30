@@ -39,6 +39,7 @@
 - TypeScript: Core Functions
 - TypeScript: TimeSpan
 - TypeScript: DateTime
+- [TypeScript: LatteEvent](https://github.com/menendezpoo/Latte/wiki/TypeScript:-LatteEvent)
 - [PHP: LatteDocument](https://github.com/menendezpoo/Latte/wiki/LatteDocument)
 - [PHP: LatteModule](https://github.com/menendezpoo/Latte/wiki/LatteModule)
 
