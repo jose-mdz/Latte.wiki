@@ -8,7 +8,7 @@
 
 **latte.data**
 - [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data)
-- DataLatte
+- [DataLatte](https://github.com/menendezpoo/Latte/wiki/DataLatte)
 - DataRecords
 - [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls)
 
