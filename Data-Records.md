@@ -223,7 +223,7 @@ The following methods can be overridden to *prepare or prevent* the insertion, u
 - `onSaving()`
 - `onDeleting()`
 
-All of these methods **can return `false`** in order to cancel the operation like the following example:
+All of these methods **can return `false` in order to cancel** the operation like the following example:
 ```php
 class Product extends productBase{
   
