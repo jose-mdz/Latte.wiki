@@ -88,6 +88,12 @@ The `productBase` declaration on the TypeScript side is stored in the `latte/mod
 
 #Records in PHP
 The PHP side of Records gives full access to manipulating and determining behavior of records.
+## Select by Auto-Incremental Value
+Use the `byAuto` method to retrieve the value of just one record from the database:
+```php
+// This will retrieve the product with id 1981 
+$product = Product::byAuto(1981);
+```
 
 ## Record Manipulation
 The `DataRecord` class provides mechanisms for easily manipulating the records on the database:
@@ -136,4 +142,9 @@ do{
 echo $sql;
 ```
 
-##Packing
+## Packing
+When transmitted to the output, records are *packed* as arrays, which will be translated as JSON. This packing process takes all the fields of the record and passes them, but you can customize the packaging process by overriding the following methods:
+
+-`pack()`
+- `onPacking()`
+- `onPacked()`
