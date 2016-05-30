@@ -160,6 +160,11 @@ Home.isMember('Joe').send((result: boolean) => {
   log(result)
 })
 
+- The class Home is available in TypeScript since it has `@remote` methods.
+- The method `isMember` is callable because it is marked as `@remote`.
+- Calling the method `isMember` return a `Message` object.
+- Calling the `send` method of `Message` actually sends the message.
+- The callback of the `send` method brings the processed result, if success on call.
 ```
 
 ## Sending Messages
@@ -168,4 +173,5 @@ Home.isMember('Joe').send((result: boolean) => {
 ## When Things Go Wrong
 ###Network Availability
 ###PHP Errors
+###Debugging PHP From JavaScript Console
 ###Empty Response
