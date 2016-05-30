@@ -206,5 +206,31 @@ class Product extends productBase{
 }
 ```
 
+## Triggers & Flow
+You can also use overriding to handle triggers on insert, update and delete of records. The following methods can be overridden to *prepare or prevent* the insertion, update or deletion of records:
+- `onInserting()`
+- `onUpdating()`
+- `onSaving()`
+- `onDeleting()`
 
-Example. 
+All of these methods can return `false` in order to cancel the operation like the following example:
+```php
+class Product extends productBase{
+  
+  // ... Class Code
+
+  /*
+   * @Override
+   */
+  public function onSaving(){
+   
+    // Don't allow to store products more expensive than 2,000
+    if($this->price > 2000){
+       return false;
+    }
+
+  }
+
+}
+```
+
