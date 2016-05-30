@@ -299,6 +299,6 @@ p.name = "TV";
 p.price = 1000;
 p.insert();
 ```
-- Insertion is done through Remote Method Invocation (RMI)
+- Insertion is done through [Remote Method Invocation](https://en.wikipedia.org/wiki/RMI) (RMI)
 - Learn more about Latte's RMI in [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls)
 - [Security considerations](https://github.com/menendezpoo/Latte/wiki/Data-Security) and restrictions apply.
