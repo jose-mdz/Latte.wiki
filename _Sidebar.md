@@ -30,7 +30,7 @@
 
 **latte.element**
 - [Hello Element](https://github.com/menendezpoo/Latte/wiki/Hello-Element)
-- General Mechanichs
+- General Mechanics
 - Element
 - Binding
 
