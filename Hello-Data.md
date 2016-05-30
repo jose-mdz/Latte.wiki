@@ -43,6 +43,11 @@ Following the same methodology you did in [Hello World](https://github.com/menen
 ```
 **❗️ Dont forget adjust the settings on `connection` to match the connection to your database**
 
+You declared three important things here:
+- **Your database connection**. Latte now knows where to go for data business.
+- **Records you use**. It doesn't matter how may tables are on your database, latte will create records code for the ones you declare here.
+- **Use of `latte.data`**. The data layer is located on this module.
+
 #Compile
 - Take a look to your `app` module files. They should look like this:
 ```
