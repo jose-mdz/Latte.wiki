@@ -50,7 +50,7 @@ DL::update("
 ```
 
 ##`getSingle()`
-This statement is useful for getting the result of a **one value** statement. 
+This statement is useful for getting the result of a **one value** statement. It doesn't matter if the query returns more rows or columns, this will always return the first value of the first row of the result.
 ```php
 // Retrieve the current date and time
 $dateTime = DL::update("SELECT NOW()");
@@ -83,8 +83,25 @@ while($r = $reader->read()){
 #Retrieving Records
 One of the **main advantages** of the data layer is the ability to retrieve records directly from making SQL queries.
 
-##arrayOf
+In order for this methods to work, you should have declared what records you are using in your [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
+
 ##oneOf
+This method returns a record as a result from the submitted query. It takes two arguments:
+-  `className`. Name of the class of the record you want as a result.
+- `query`. Actual SQL to retrieve data about the record.
+
+If the query returned no result, the returned value will be `null`.
+```php
+// Retrieve product 1981
+$product = DL::oneOf('Product', "
+  SELECT *
+  FROM product
+  WHERE id = 1981
+");
+```
+
+##arrayOf
+
 ##pageOf
 ##Retrieving Records With Linked Objects
 ##The `#COLUMNS` Wildcard
