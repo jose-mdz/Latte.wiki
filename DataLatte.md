@@ -288,5 +288,34 @@ FROM product
   INNER JOIN purchase USING (idproduct)
 WHERE idproduct = 1981
 ```
+The field recognition system on `DataLatte` will accurately match each field value with the property on the object where it belongs.
+
 #Date and Time Utils
-`DataLatte`
+`DataLatte` includes a copule of methods for easier handling of MySQL style date and time format.
+##`date()` and `dateTime()`
+Converts a PHP timestamp into a MySQL formatted date or date and time. When **no argument** is passed to this method, the current timestamp will be used.
+```php
+
+// Gets date
+echo DL::date(); // Prints 2016-05-30
+
+// Get date and time
+echo DL::dateTime(); // Prints 2016-05-30 11:47:00
+
+// Tomorrow
+echo DL::date(time() + 24 * 60 * 60); // Prints 2016-05-31
+
+```
+##`timestamp()`
+This function does the opposite by taking the MySQL formatted date and time and returning it as a PHP Unix timestamp.
+
+```php
+
+// Date
+echo DL::timestamp('2016-05-30'); // Prints 1464584400
+
+// Date and time
+echo DL::timestamp('2016-05-30 11:47:00'); // Prints 1464626820
+
+
+```
