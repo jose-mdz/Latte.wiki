@@ -152,6 +152,16 @@ class Home{
 The script throws an exception if no session is detected. Control flow is easier to handle and follow.
 
 # TypeScript: Client Side
+Sending remote calls to server is an everyday thing in Latte. Since the TypeScript side of the classes mimic the names of the methods, things get really easy:
+
+```typescript
+// Call the method we declared on PHP
+Home.isMember('Joe').send((result: boolean) => {
+  log(result)
+})
+
+```
+
 ## Sending Messages
 ## Message Class
 ## RemoteCall Class
