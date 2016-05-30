@@ -1,7 +1,7 @@
 #Everything Data
 `DataLatte` is the main PHP class where all data related action happens. This class is responsible for making SQL queries, managing the database connections, and retrieving records.
 
-All the examples on this page assume you have a table named **product** with the following specification
+All the examples on this page assume you have a table named **product** with the following specification:
 
 **Table `product`**
 
@@ -177,7 +177,10 @@ It inserts the `SQL_CALC_FOUND_ROWS` flag after the `SELECT` keyword, it also ap
 ##Retrieving Records With Linked Objects
 All the record retrieving methods above have the ability to return child objects of the record.
 
-For example, lets assume that additional to the product table.
+For example, lets assume that additional to the product table, you have the following tables:
+
+**Table `stock`**
+
 
 ##The `#COLUMNS` Wildcard
 #Date and Time Utils
