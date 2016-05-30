@@ -126,6 +126,31 @@ class Home{
 ```
 
 ## Throw Exceptions for Failure
+When something goes wrong, you may throw an Exception to indicate failure of execution. This Exception will be handled properly by Latte and return the message as failed to the client.
+
+```php
+class Home{
+
+  /*
+   * This comment
+   * @remote
+   * @param string $name
+   * @return boolean
+   * @throw Exception
+   */
+  public static function isMember($name){
+    
+    if(!Session::hasSession){
+      throw new Exception("There is no Session");
+    }
+
+    return $name == 'Joseph';
+  }
+
+}
+```
+The script throws an exception if no session is detected. Control flow is easier to handle and follow.
+
 # TypeScript: Client Side
 ## Sending Messages
 ## Message Class
