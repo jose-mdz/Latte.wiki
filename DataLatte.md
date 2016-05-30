@@ -85,7 +85,7 @@ One of the **main advantages** of the data layer is the ability to retrieve reco
 
 In order for this methods to work, you should have declared what records you are using in your [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
 
-##oneOf
+##`oneOf`
 This method returns a record as a result from the submitted query. It takes two arguments:
 -  `className`. Name of the class of the record you want as a result.
 - `query`. Actual SQL to retrieve data about the record.
@@ -98,11 +98,40 @@ $product = DL::oneOf('Product', "
   FROM product
   WHERE id = 1981
 ");
+
+// Change price
+$product->price *= 0.1;
+
+// Save changes
+$product->save();
 ```
 
-##arrayOf
+##`arrayOf`
+This method works just like `oneOf`, but returning an array of the specified record.
 
-##pageOf
+If the query returned no result, an **empty array** will be returned.
+```php
+// Retrieve red products
+$products = DL::oneOf('Product', "
+  SELECT *
+  FROM product
+  WHERE tag = 'red'
+");
+
+// Scan products
+foreach($products as $product){
+
+  // Change price
+  $product->price *= 0.1;
+
+  // Save changes
+  $product->save();
+
+}
+
+```
+
+##`pageOf`
 ##Retrieving Records With Linked Objects
 ##The `#COLUMNS` Wildcard
 #Date and Time Utils
