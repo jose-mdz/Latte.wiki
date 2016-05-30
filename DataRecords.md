@@ -2,15 +2,7 @@ DataRecords are object representation of tables in your database. This records a
 
 It saves you lots of time and error prone coding because you can easily manipulate your table records using object-oriented notation.
 
-For example, this lines of code inserts a new product on the `product` table:
-```php
-$p = new Product();
-$p->name = "TV";
-$p->price = 1000;
-$p->save();
-echo "Inserted";
-```
-Being a little dramatic, but considering how much of code out there goes, the typical example would go like this:
+Being a little dramatic, but considering how much of code out there goes, the typical example of how to insert a record in the table product whould look like:
 ```php
 $servername = "localhost";
 $username = "username";
@@ -36,3 +28,11 @@ if(mysqli_query($conn, "INSERT INTO TABLE product (name, value) VALUES ('TV', 10
 // Close connection
 mysqli_close($conn);
 ```
+The same thing would take much less, more readable lines of Latte code:
+```php
+$p = new Product();
+$p->name = "TV";
+$p->price = 1000;
+$p->save();
+```
+Of course most of the work on the previous example is taken care of by Latte. Remember to set up your connection parameters in your module's [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
