@@ -186,8 +186,24 @@ class Product extends productBase{
 ### `onPacking()`
 This method is called just before packing the record. Override this method to make any preparations, validations or security checks.
 
-### `onPacked($array)`
+### `onPacked(&$array)`
+```php
+class Product extends productBase{
+  
+  // ... Class Code
 
+  /*
+   * @Override
+   */
+  public function onPacked(&$array){
+   
+    // Add the price property
+    $arr['properties']['price'] = 100;
+
+  }
+
+}
+```
 
 
 Example. 
