@@ -1,6 +1,14 @@
 #Everything Data
 `DataLatte` is the main PHP class where all data related action happens. This class is responsible for making SQL queries, managing the database connections, and retrieving records.
 
+All the examples on this page assume you have a table named **product** with the following specification
+|Field|Type|Extra
+|---|---|---
+|idproduct|int|auto_increment
+|name|varchar(128)|
+|tag|varchar(128)|
+|price|float|
+
 ##`DL` Sugar
 Although all the action happens in the `DataLatte` class, you may use the shorthand `DL`. It keeps your code cleaner and it's easier to type.
 
@@ -85,7 +93,7 @@ One of the **main advantages** of the data layer is the ability to retrieve reco
 
 In order for this methods to work, you should have declared what records you are using in your [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
 
-##`oneOf`
+##`oneOf()`
 This method returns a record as a result from the submitted query. It takes two arguments:
 -  `className`. Name of the class of the record you want as a result.
 - `query`. Actual SQL to retrieve data about the record.
@@ -106,7 +114,7 @@ $product->price *= 0.1;
 $product->save();
 ```
 
-##`arrayOf`
+##`arrayOf()`
 This method works just like `oneOf`, but returning an array of the specified record.
 
 If the query returned no result, an **empty array** will be returned.
@@ -131,7 +139,7 @@ foreach($products as $product){
 
 ```
 
-##`pageOf`
+##`pageOf()`
 This is a little more sophisticated method that helps to get paginated data. You submit a regular select statement and `DataLatte` will modify a little about your query to make it paginated. 
 You should pass the following arguments:
 - `className`. Name of the class of records you want to retrieve.
@@ -160,8 +168,13 @@ $products = DL::pageOf('Product', "SELECT * FROM product", 2, 30);
 ```
 
 **How `DataLatte` does it?**
+
 It inserts the `SQL_CALC_FOUND_ROWS` flag after the `SELECT` keyword, it also appends `LIMIT` and `OFFSET` statements at the end to delimit which rows to retrieve.
 
 ##Retrieving Records With Linked Objects
+All the record retrieving methods above have the ability to return child objects of the record.
+
+For example, lets assume that additional to the product table.
+
 ##The `#COLUMNS` Wildcard
 #Date and Time Utils
