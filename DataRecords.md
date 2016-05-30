@@ -2,37 +2,34 @@ DataRecords are *object representation* of **tables in your database**. This rec
 
 It saves you lots of time and error prone coding because you can easily manipulate your table records using object-oriented notation.
 
-Being a little dramatic, but considering how your typical example goes, how to insert a record in the table `product` whould look like:
-```php
-$servername = "localhost";
-$username = "username";
-$password = "password";
+The examples on this page assume you have a table named **product** with the following specification:
 
-// Create connection
-$conn = mysqli_connect($servername, $username, $password);
+**Table `product`**
 
-// Check connection
-if (!$conn) {
-    die("Connection failed: " . mysqli_connect_error());
-}
+|Field|Type|Extra
+|---|---|---
+|idproduct|int|auto_increment
+|name|varchar(128)|
+|tag|varchar(128)|
+|price|float|
 
-// Connected successfully
+#Declaring Records in `module.json`
+In order to have your records under the management of Latte, you should declare them in the [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
 
-// Submit query
-if(mysqli_query($conn, "INSERT INTO TABLE product (name, value) VALUES ('TV', 1000)")){
-  echo "Inserted";
-}else {
-  die("Error executing query");
-}
+#Records in PHP
+The records in PHP are generated directly on the `latte/module/php` folder.
+##`insert()`, `update()`, and `save()`
 
-// Close connection
-mysqli_close($conn);
-```
-The same thing would take much less, more readable lines of Latte code:
+##`delete()`
+
+##Saving Records
 ```php
 $p = new Product();
 $p->name = "TV";
 $p->price = 1000;
-$p->save();
+$p->save();  // Inserts if not inserted, Updates otherwise.
 ```
-Of course most of the work on the previous example is taken care of by Latte. Remember to set up your connection parameters in your module's [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
+
+##Deleting Records
+
+##Packing
