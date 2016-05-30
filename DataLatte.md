@@ -22,8 +22,11 @@ Although, when needed, you should know the following:
 - You may also intialize the `$current` connection all by yourself before making any calls to `DataLatte`.
 
 ```php
-// Change DataLatte connection temporally
+
+// Catch the current connection
 $connectionCache = DL::$current;
+
+// Change DataLatte connection temporally
 DL::$current = new DataConnection('user', 'pass', 'host', 'db');
 
 // [Do some stuff]
