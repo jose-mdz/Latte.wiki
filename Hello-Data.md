@@ -164,7 +164,7 @@ The result on the console should be an array of one element, the `Person` object
 - When submitting a SQL query you may retrieve records automatically.
 - You may seamlessly pass data and call methods on server from JavaScript (or TypeScript for that matter)
 
-**Where to go now?**
+##Where to go now?
 
 Now that you now how to handle data, you may want to learn how to place it on your DOM.
 
