@@ -143,8 +143,45 @@ echo $sql;
 ```
 
 ## Packing
-When transmitted to the output, records are *packed* as arrays, which will be translated as JSON. This packing process takes all the fields of the record and passes them, but you can customize the packaging process by overriding the following methods:
+When transmitted to the output, records are *packed* as arrays, which will be translated as JSON. This packing process takes all the fields of the record and passes them, but you can customize the packaging process by overriding the packaging process methods.
 
--`pack()`
-- `onPacking()`
-- `onPacked()`
+The pack of a record looks have the following structure:
+
+|Field|Type|Description
+|---|---|---
+|type|string|Always `DataRecord`
+|recordId|number|The value of auto-incremental field
+|fields|array|Names and values of table fields
+|properties|array|Names and values of non-database properties
+
+
+**⛔ Do not place database calls** on any of the packaging methods. This will degrade the performance of your app significantly and may lead to other problems.
+
+### `pack(): array`
+This method is the one in charge for packaging the record. Overriding this method the wrong way affects directly the packing of the record.
+```php
+class Product extends productBase{
+  
+  // ... Class Code
+
+  /*
+   * @Override
+   */
+  public function pack(){
+    $arr = parent::pack();
+    
+    // Add the price property
+    $arr['properties']['price'] = 100;
+  }
+
+}
+```
+
+### `onPacking()`
+This method is called just before packaging
+
+### `onPacked($array)`
+
+All properties of the record who are instances of `DataRecord` **are packed automatically** along with the properties of the record.
+
+Example. 
