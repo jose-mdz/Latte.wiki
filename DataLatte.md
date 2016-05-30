@@ -37,9 +37,9 @@ DL::$current = $connectionCache;
 
 #Submitting SQL
 
-##DL::update()
-##DL::getSingle()
-##DL::getCache()
+##`DL::update()`
+##`DL::getSingle()`
+##getCache()
 #Retrieving Records
 ##arrayOf
 ##oneOf
