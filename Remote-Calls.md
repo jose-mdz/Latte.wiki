@@ -152,8 +152,10 @@ class Home{
 The script throws an exception if no session is detected. Control flow is easier to handle and follow.
 
 # TypeScript: Client Side
-Sending remote calls to server is an everyday thing in Latte. Since the TypeScript side of the classes mimic the names of the methods, things get really easy:
+Sending remote calls to server is an everyday thing in Latte. From the Latte perspective, the client's browser is just another client from which calls can be made. We advise you to rely on PHP Session mechanism to keep track of the client activity and know if the correct user is making the calls.
 
+## Sending Messages
+Since the TypeScript side of the classes mimic the names of the methods, things get really easy:
 ```typescript
 // Call the method we declared on PHP
 Home.isMember('Joe').send((result: boolean) => {
@@ -167,9 +169,22 @@ Home.isMember('Joe').send((result: boolean) => {
 - Calling the `send` method of `Message` actually sends the message.
 - The callback of the `send` method brings the processed result, if success on call.
 
-## Sending Messages
-## Message Class
 ## RemoteCall Class
+This class represents the call to a single method of a class of a module in your app.
+
+`RemoteCall` properties:
+
+|Property|Type|Description
+|---|---|---
+|moduleName|string|Name of the module of Class
+|className|string|Name of Class where method is
+|method|string|Name of method
+|params|object|Arguments to pass to method
+|id|number|Id of object (If method is instance method)
+
+## Message Class
+The message class is in charge of sending `RemoteCall` objects to the server, and receiving `RemoteResponse` objects. This all can be seamless to you.
+
 ## When Things Go Wrong
 ###Network Availability
 ###PHP Errors
