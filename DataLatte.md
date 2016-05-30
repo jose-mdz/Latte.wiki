@@ -261,7 +261,7 @@ $product = DL::oneOf('Product, Stock, Purchase', "
 ```
 Before the SQL statement is submitted to the database, the `#COLUMNS` wildcard will be 
 replaced for the field by field listing as follows:
-```mysql
+```sql
 SELECT 
   product.idproduct AS 'product.idproduct',
   product.name AS 'product.name',
