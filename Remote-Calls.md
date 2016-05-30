@@ -22,6 +22,22 @@ class Home{
 }
 ```
 
+## Only Multiline Comments
+You can only use multiline (`/**/`) style comments to documentate PHP methods. Single line or other kind of commens won't be identified by Latte.
+```php
+class Home{
+
+  //
+  // This comment is NOT ACCEPTED and won't be recognized by xlatte
+  // @remote
+  //
+  public static function getNumber(){
+    return 4110;
+  }
+
+}
+```
+
 ## Static vs Instance
 Methods of classes may be static and instance methods. As you can see the example above, `getNumber` was declared static. 
 
@@ -31,12 +47,26 @@ Thus, the following rules apply.
 - Any class of any kind in PHP may declare **static** `@remote` methods.
 - Only classes extending `DataRecord` may declare **non static** `@remote` methods.
 
-## Parameters
-It's important to know that **every argument must be documented** or else the compilation process **will fail**.
+## Arguments and Return Value
+- It's important to know that **every argument must be documented** or else the compilation process **will fail**.
+- Although data types between PHP and JavaScript are alike, not everything can be passed as arguments for `@remote` methods.
 
-Although data types between PHP and JavaScript are alike, not everything can be passed as arguments for `@remote` methods.
+The format of the PHPDoc must be `@param type $argumentName`, example:
+```php
+class Home{
 
-TODO
+  /*
+   * This comment
+   * @remote
+   * @param string $name
+   * @return boolean
+   */
+  public static function isMember($name){
+    return $name == 'Joseph';
+  }
+
+}
+```
 
 ## Paginated Results
 
