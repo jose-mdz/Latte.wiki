@@ -149,11 +149,12 @@ The pack of a record looks have the following structure:
 
 |Field|Type|Description
 |---|---|---
-|type|string|Always `DataRecord`
-|recordId|number|The value of auto-incremental field
-|fields|array|Names and values of table fields
-|properties|array|Names and values of non-database properties
+|`type`|string|Always `DataRecord`
+|`recordId`|number|The value of auto-incremental field
+|`fields`|array|Names and values of table fields
+|`properties`|array|Names and values of non-database properties
 
+All properties of the record who are instances of `DataRecord` **are packed automatically** along with the `properties` section of the packed record.
 
 **⛔ Do not place database calls** on any of the packaging methods. This will degrade the performance of your app significantly and may lead to other problems.
 
@@ -168,20 +169,25 @@ class Product extends productBase{
    * @Override
    */
   public function pack(){
+   
+    // Get already packed record
     $arr = parent::pack();
     
     // Add the price property
     $arr['properties']['price'] = 100;
+
+    // Don't miss this line!
+    return $arr;
   }
 
 }
 ```
 
 ### `onPacking()`
-This method is called just before packaging
+This method is called just before packing the record. Override this method to make any preparations, validations or security checks.
 
 ### `onPacked($array)`
 
-All properties of the record who are instances of `DataRecord` **are packed automatically** along with the properties of the record.
+
 
 Example. 
