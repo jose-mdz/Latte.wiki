@@ -260,7 +260,15 @@ $product = DL::oneOf('Product, Stock, Purchase', "
 ");
 ```
 Before the SQL statement is submitted to the database, the `#COLUMNS` wildcard will be 
-replaced for the field by field listing as follows:
+replaced for the field by field listing, so the query
+```sql
+SELECT #COLUMNS
+FROM product
+  INNER JOIN stock USING (idproduct)
+  INNER JOIN purchase USING (idproduct)
+WHERE idproduct = 1981
+```
+Will be expanded to:
 ```sql
 SELECT 
   product.idproduct AS 'product.idproduct',
