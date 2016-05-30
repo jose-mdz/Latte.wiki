@@ -163,7 +163,7 @@ The result on the console should be an array of one element, the `Person` object
 - When sending the call, you receive the data returned by the method in the *callback*.
 - The body of our handling callback simply logs to the console the data returned by the `catalog()` call.
 
-#What you have learned
+#What You Have Learned
 - If you should let Latte know your database connection parameters.
 - You should declare the records you use in [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
 - Latte creates the files for the Records stub automatically for you.
@@ -171,7 +171,7 @@ The result on the console should be an array of one element, the `Person` object
 - When submitting a SQL query you may retrieve records automatically.
 - You may seamlessly pass data and call methods on server from JavaScript (or TypeScript for that matter)
 
-##Where to go now?
+##Where to Go Now?
 
 Now that you now how to handle data, you may want to learn how to place it on your DOM.
 
