@@ -49,25 +49,40 @@ DL::update("
 ");
 ```
 
-##`DL::getSingle()`
+##`getSingle()`
 This statement is useful for getting the result of a **one value** statement. 
 ```php
 // Retrieve the current date and time
 $dateTime = DL::update("SELECT NOW()");
 ```
-##getCache()
+##`getCache()`
 This query catches all data in an array structure.
 ```php
-// Retrieve products
+// Retrieve red products
 $data = DL::update("
   SELECT *
   FROM product 
+  WHERE tag = 'red'
 ");
 
-// Returns an array with product values
+// $data is an array with product values
 
 ```
+##`getReader()`
+This method returns a `DataReader` object instead of an array. This means that keeps the connection open and waits for you to read the result from the database. Use this method for retrieving **large amounts of data**.
+```php
+// Retrieve all the products catalog and write it to a file
+$reader = DL::getReader("SELECT * FROM product");
+
+// Write contents to a file
+while($r = $reader->read()){
+   file_put_contents("products.txt", $r, FILE_APPEND);
+}
+```
+
 #Retrieving Records
+One of the **main advantages** of the data layer is the ability to retrieve records directly from making SQL queries.
+
 ##arrayOf
 ##oneOf
 ##pageOf
