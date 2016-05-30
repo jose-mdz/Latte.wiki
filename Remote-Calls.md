@@ -182,6 +182,35 @@ This class represents the call to a single method of a class of a module in your
 |params|object|Arguments to pass to method
 |id|number|Id of object (If method is instance method)
 
+###RemoteCall<T> is Generic
+The type argument of this generic class declares what kind of data the remote method returns, so if a method returns a `boolean` object, the TypeScript compiler will properly validate the kind of callback you are handling.
+
+###Handling Responses
+`RemoteCall` declares two events of type [LatteEvent](https://github.com/menendezpoo/Latte/wiki/TypeScript:-LatteEvent): 
+- `success`. Occurs when call returns a result successfully.
+- `failure`. Occurs when something went wrong.
+
+All the methods generated automatically when compiling your module return a `RemoteCall` object. It is usually handled in two ways.
+
+####Directly Sending a `RemoteCall`
+To directly send the remote call, use the `send` function. This function receives two optional arguments: `success` and `failure` wich are callbacks for both scenarios.
+```typescript
+// Directly send a single RemoteCall
+Home.send(
+  // Success handler
+  (b: boolean) => { log("Success") },
+
+  // Failure handler
+  (error: string, code: number) => { log("Failure") }
+)
+```
+The `send` method wraps the call in a Message object and sends it away.
+
+####Assigning handlers to a remote call
+```typescript
+
+```
+
 ## Message Class
 The message class is in charge of sending `RemoteCall` objects to the server, and receiving `RemoteResponse` objects. This all can be seamless to you.
 
