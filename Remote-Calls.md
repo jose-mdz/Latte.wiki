@@ -22,6 +22,16 @@ class Home{
 }
 ```
 
+## Static vs Instance
+Methods of classes may be static and instance methods. As you can see the example above, `getNumber` was declared static. 
+
+This is because if you want to call an *instance method* you should indicate how to **bring this instance to life**, and then call the method on it.
+
+Thus, the following rules apply.
+- Any class of any kind in PHP may declare **static** `@remote` methods.
+- Only classes extending `DataRecord` may delcare **non static** `@remote` methods.
+
+
 ## The Correct Parameters
 
 ## Paginated Results
