@@ -207,7 +207,17 @@ class Product extends productBase{
 ```
 
 ## Triggers & Flow
-You can also use overriding to handle triggers on insert, update and delete of records. The following methods can be overridden to *prepare or prevent* the insertion, update or deletion of records:
+You can also use overriding to handle triggers on insert, update and delete of records. 
+
+|Insert|Update|Delete
+|---|---|---
+|onSaving()|onSaving()|
+|onInserting()|onUpdating()|onDeleting()
+|onInsert()|onUpdate()|onDelete()
+|onSave()|onSave()|
+
+### Prevention
+The following methods can be overridden to *prepare or prevent* the insertion, update or deletion of records:
 - `onInserting()`
 - `onUpdating()`
 - `onSaving()`
