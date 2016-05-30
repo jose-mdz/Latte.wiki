@@ -108,7 +108,7 @@ module latte{
 - Go to your MySQL client and check the contents of the `person` table.
 - Yeah. It was that easy.
 
-> **Security Warning*** Never use this code on production.
+> **Security Warning** Never use this code on production.
 > <br>Further reading this documentation will teach you how to secure your records.
 
 #Time to Write SQL
@@ -146,12 +146,27 @@ Although you only added one method, there is a log going on here:
 - Open the console
 - Type the following command
 ```javascript
-> latte.Person.catalog().send(function(d){console.log(d)})
+> latte.Person.catalog().send(function(d){ console.log(d) })
 ```
 The result on the console should be an array of one element, the `Person` object we just inserted.
 
 **What happened?**
-- In the PHP class, you declared the `catalog` method as `@remote` this tells Latte that it should accept remote calls, this means, not from PHP. You can learn more about this in [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls).
+- In the PHP class, you declared the `catalog` method as `@remote`; this tells Latte that it should accept remote calls, this means, not from PHP. You can learn more about this in [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls).
 - Calling the `catalog()` method from JavaScript returns a Message Object, who knows how to make the remote call.
 - When sending the call, you receive the data returned by the method in the *callback*.
-[TODO: Finish this]
+- The body of our handling callback simply logs to the console the data returned by the `catalog()` call.
+
+#What you have learned
+- If you should let Latte know your database connection parameters.
+- You should declare the records you use in [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
+- Latte creates the files for the Records stub automatically for you.
+- Latte can handle for you the SQL for inserting and updating records.
+- When submitting a SQL query you may retrieve records automatically.
+- You may seamlessly pass data and call methods on server from JavaScript (or TypeScript for that matter)
+
+**Where to go now?**
+
+Now that you now how to handle data, you may want to learn how to place it on your DOM.
+
+- [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI). Recommended for Backends.
+- [Hello Element](https://github.com/menendezpoo/Latte/wiki/Hello-Element). Recommended for Frontends.
