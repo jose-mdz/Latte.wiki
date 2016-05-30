@@ -292,4 +292,13 @@ The TypeScript version of the records have access to remote calling:
 - `save()`
 - `delete()`
 
-Although [security considerations](https://github.com/menendezpoo/Latte/wiki/Data-Security) and restrictions apply.
+Example of TypeScript call to insert:
+```typescript
+var p = new Product();
+p.name = "TV";
+p.price = 1000;
+p.insert();
+```
+- Insertion is done through Remote Method Invocation (RMI)
+- Learn more about Latte's RMI in [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls)
+- [Security considerations](https://github.com/menendezpoo/Latte/wiki/Data-Security) and restrictions apply.
