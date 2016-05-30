@@ -27,7 +27,7 @@
 - Forms
 - Children Management
 - Grid
-- [DataRecords on TypeScript](https://github.com/menendezpoo/Latte/wiki/DataRecords-on-TypeScript)
+- [DataRecords UI](https://github.com/menendezpoo/Latte/wiki/DataRecords-UI)
 
 **latte.element**
 - [Hello Element](https://github.com/menendezpoo/Latte/wiki/Hello-Element)
