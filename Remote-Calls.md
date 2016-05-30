@@ -68,6 +68,21 @@ class Home{
 }
 ```
 
+### Accepted Arguments
+
+|PHP Type| Converted to TypeScript Type
+|---|---
+|bool|boolean
+|boolean|boolean
+|string|string
+|int|number
+|float|number
+|double|number
+|mixed|any
+|*|any
+|object|any
+
+
 ## Paginated Results
 
 ## Throw Exceptions for Failure
