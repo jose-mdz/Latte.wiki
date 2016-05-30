@@ -1,7 +1,9 @@
 #Everything Data
-`DataLatte` is the main PHP class where all data related action happens. This class is responsible for making SQL queries, managing the database connections, and retrieving records.
+`DataLatte` is the main PHP class where all data related action happens. This class is responsible for making SQL queries, managing the database connections, and retrieving records. 
 
-All the examples on this page assume you have a table named **product** with the following specification:
+All the methods and properties in the `DataLatte` class are `static` and so you should never instantiate this class.
+
+The examples on this page assume you have a table named **product** with the following specification:
 
 **Table `product`**
 
@@ -260,7 +262,7 @@ $product = DL::oneOf('Product, Stock, Purchase', "
 ");
 ```
 Before the SQL statement is submitted to the database, the `#COLUMNS` wildcard will be 
-replaced for the field by field listing, so the query
+replaced for the field by field listing, so the query:
 ```sql
 SELECT #COLUMNS
 FROM product
@@ -287,3 +289,4 @@ FROM product
 WHERE idproduct = 1981
 ```
 #Date and Time Utils
+`DataLatte`
