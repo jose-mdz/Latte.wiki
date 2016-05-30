@@ -29,9 +29,11 @@ This is because if you want to call an *instance method* you should indicate how
 
 Thus, the following rules apply.
 - Any class of any kind in PHP may declare **static** `@remote` methods.
-- Only classes extending `DataRecord` may delcare **non static** `@remote` methods.
+- Only classes extending `DataRecord` may declare **non static** `@remote` methods.
 
-## The Correct Parameters
+## Parameters
+It's important to know that **every argument must be documented** or else the compilation process **will fail**.
+
 Although data types between PHP and JavaScript are alike, not everything can be passed as arguments for `@remote` methods.
 
 TODO
