@@ -21,6 +21,17 @@ Although, when needed, you should know the following:
 - If you need an alternate connection to write or retrieve data from another connection, you may change this connection at runtime.
 - You may also intialize the `$current` connection all by yourself before making any calls to `DataLatte`.
 
+```php
+// Change DataLatte connection temporally
+$connectionCache = DL::$current;
+DL::$current = new DataConnection('user', 'pass', 'host', 'db');
+
+// [Do some stuff]
+
+// Restore the previous connection
+DL::$current = $connectionCache;
+```
+
 #Submitting SQL
 ##Making Update Queries
 ##Getting Data
