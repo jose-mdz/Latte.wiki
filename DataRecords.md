@@ -87,7 +87,7 @@ module latte {
 The `productBase` declaration on the TypeScript side is stored in the `latte/module/support/ts-declarations` folder.
 
 #Records in PHP
-The records in PHP are generated directly on the `latte/module/php` folder.
+The PHP side of Records gives full access to manipulating and determining behavior of records.
 
 ## Record Manipulation
 The `DataRecord` class provides mechanisms for easily manipulating the records on the database:
@@ -117,9 +117,10 @@ $p->save(new DataConnection('user', 'pass', 'db'));
 
 ##Batch Operations
 There are also analogous methods for getting the SQL that will be executed for manipulating the records:
-- getInsertQuery()
-- getUpdateQuery()
-- getDeleteQuery()
+- `getInsertQuery()`
+- `getUpdateQuery()`
+- `getDeleteQuery()`
+
 The SQL can be stored and executed anywhere else:
 
 ```php
