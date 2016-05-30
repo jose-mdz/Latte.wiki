@@ -247,6 +247,11 @@ class Product extends productBase{
 ### Reaction
 You can override this methods to react after the action has happened and confirmed.
 
+- `onInsert()`
+- `onUpdate()`
+- `onSave()`
+- `onDelete()`
+
 ```php
 class Purchase extends purchaseBase{
   
