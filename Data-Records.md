@@ -273,3 +273,23 @@ class Purchase extends purchaseBase{
 
 }
 ```
+
+#Records in TypeScript
+Records in TypeScript are there for handling client side business, but take more relevance when data binding them to UI elements.
+
+Please keep in mind that **remote methods are mirrored** to TypeScript for [Remote Calling](https://github.com/menendezpoo/Latte/wiki/Remote-Calls) purposes classes so you may not define methods with the same name that they have in their PHP counterpart.
+
+##Metadata
+Records in TypeScript do know the fields of the record, although metadata about the fields should be provided in order for calls to go through. Learn more about this in [DataRecords-UI](https://github.com/menendezpoo/Latte/wiki/DataRecords-UI)
+
+##Data Records on UI
+Please refer to the [DataRecords UI](https://github.com/menendezpoo/Latte/wiki/DataRecords-UI) document to learn all about how you can produce UI elements automatically from DataRecords metadata.
+
+##Record Manipulation From TypeScript
+The TypeScript version of the records have access to remote calling:
+- `insert()`
+- `update()`
+- `save()`
+- `delete()`
+
+Although [security considerations](https://github.com/menendezpoo/Latte/wiki/Data-Security) and restrictions apply.
