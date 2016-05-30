@@ -70,6 +70,7 @@ class Home{
 
 ### Accepted Arguments
 These are the only types of arguments accepted:
+
 |PHP Type| Converted to TypeScript Type
 |---|---
 |bool|boolean
