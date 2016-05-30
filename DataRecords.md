@@ -76,13 +76,15 @@ module latte {
     /**
      * Record for table product
      */
-    export class Product {
+    export class Product extends productBase{
 
 
     }
 
 }
 ```
+
+The `productBase` declaration on the TypeScript side is stored in the `latte/module/support/ts-declarations` folder.
 
 #Records in PHP
 The records in PHP are generated directly on the `latte/module/php` folder.
