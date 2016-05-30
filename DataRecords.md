@@ -90,10 +90,13 @@ The `productBase` declaration on the TypeScript side is stored in the `latte/mod
 The records in PHP are generated directly on the `latte/module/php` folder.
 
 ## Record Manipulation
+The `DataRecord` class provides mechanisms for easily manipulating the records on the database:
+
 - `insert()`
 - `update()`
 - `save()`
 - `delete()`
+
 These methods are used for inserting, updating and deleting the records. The save method either inserts or updates, depending on the value of the auto-incremental field.
 
 ```php
@@ -105,7 +108,6 @@ $p->save();  // Inserts if not inserted, Updates otherwise.
 **Passing a Connection**
 When calling the manipulation methods, Latte will use the `DL::$current` connection, but you may optionally specify another connection as a parameter: 
 ```php
-
 $p = new Product();
 $p->name = "TV";
 $p->price = 1000;
@@ -114,5 +116,23 @@ $p->save(new DataConnection('user', 'pass', 'db'));
 ```
 
 ##Batch Operations
+There are also analogous methods for getting the SQL that will be executed for manipulating the records:
+- getInsertQuery()
+- getUpdateQuery()
+- getDeleteQuery()
+The SQL can be stored and executed anywhere else:
+
+```php
+$i = 0;
+$sql = "";
+do{
+  $p = new Product();
+  $p->price = rand();
+  $sql .= $p->getInsertQuery();
+}while($i++ < 1000)
+
+// $sql now have the sql to insert a thousand records.
+echo $sql;
+```
 
 ##Packing
