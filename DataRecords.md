@@ -2,17 +2,37 @@ DataRecords are object representation of tables in your database. This records a
 
 It saves you lots of time and error prone coding because you can easily manipulate your table records using object-oriented notation.
 
-We assume that writing this bit of PHP code:
+For example, this lines of code inserts a new product on the `product` table:
 ```php
 $p = new Product();
 $p->name = "TV";
 $p->price = 1000;
 $p->save();
+echo "Inserted";
 ```
-Is way easier than typing the statement:
-```sql
-INSERT INTO TABLE 
-product (name, value)
-VALUES ('TV', 1000)
+Being a little dramatic, but considering how much of code out there goes, the typical example would go like this:
+```php
+$servername = "localhost";
+$username = "username";
+$password = "password";
+
+// Create connection
+$conn = mysqli_connect($servername, $username, $password);
+
+// Check connection
+if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+
+// Connected successfully
+
+// Submit query
+if(mysqli_query($conn, "INSERT INTO TABLE product (name, value) VALUES ('TV', 1000)")){
+  echo "Inserted";
+}else {
+  die("Error executing query");
+}
+
+// Close connection
+mysqli_close($conn);
 ```
-Although the amount of code is similar, but the one on Latte is managed, autocompleted and easier to remember.
