@@ -17,6 +17,7 @@ The examples on this page assume you have a table named **product** with the fol
 In order to have your records under the management of Latte, you should declare them in the [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file.
 
 A typical declaration of records should look like:
+
 ```json
 "records" : [
   "Product",
@@ -24,8 +25,19 @@ A typical declaration of records should look like:
   "Stock"
 ]
 ```
+This names should match the names on your database table, without casing. For example, on our database the table names in MySQL for this are: `product`, `purchase` and `stock`; All lowercase.
 
-Use the names you want the final records to have.
+##Use the Name of Record You Want
+Use the names you want the final records to have. Let's say there is another table that is named `producttag` in our database. The record can be named `RecordTag`, by specifying it on the declaration:
+```json
+"records" : [
+  "Product",
+  "ProductTag",
+  "Purchase",
+  "Stock"
+]
+```
+This way, the record files will be named `ProductTag.php` and `ProductTag.ts`, and the names of the classes on both PHP and Typescript will be `ProductTag`. The name of the table in MySQL can keep its naming in all lowercase with no interfering functionality.
 
 #Records in PHP
 The records in PHP are generated directly on the `latte/module/php` folder.
