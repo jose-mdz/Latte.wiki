@@ -189,6 +189,7 @@ For example, lets assume that additional to the product table, you have the foll
 
 
 **Table `purchase`**
+
 |Field|Type|Extra
 |---|---|---
 |idpurchase|int|auto_increment
