@@ -4,6 +4,14 @@
 ##`DL` Sugar
 Although all the action happens in the `DataLatte` class, you may use the shorthand `DL`. It keeps your code cleaner and it's easier to type.
 
+```php
+// Retrieve the current date and time.
+echo DataLatte::getSingle("SELECT NOW()");
+
+// This line is exactly the same than the one above.
+echo DL::getSingle("SELECT NOW()");
+```
+
 ##Managing Connections
 In regular Latte code you should not tamper with the data connection. It is **highly recommended** to use the `connection` setting in [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
 
