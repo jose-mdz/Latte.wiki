@@ -31,8 +31,10 @@ Thus, the following rules apply.
 - Any class of any kind in PHP may declare **static** `@remote` methods.
 - Only classes extending `DataRecord` may delcare **non static** `@remote` methods.
 
-
 ## The Correct Parameters
+Although data types between PHP and JavaScript are alike, not everything can be passed as arguments for `@remote` methods.
+
+TODO
 
 ## Paginated Results
 
