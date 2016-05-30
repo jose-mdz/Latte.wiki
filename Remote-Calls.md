@@ -69,7 +69,7 @@ class Home{
 ```
 
 ### Accepted Arguments
-
+These are the only types of arguments accepted:
 |PHP Type| Converted to TypeScript Type
 |---|---
 |bool|boolean
@@ -82,8 +82,46 @@ class Home{
 |*|any
 |object|any
 
+###Returning Values
+The same values can be returned, additionally:
+|PHP Type| Converted to TypeScript Type
+|---|---
+|DataRecord|DataRecord
+|[Subclass of DataRecord]|[Subclass of DataRecord]
+|(array)|(array)
 
-## Paginated Results
+Example of returning array:
+```php
+class Home{
+
+  /*
+   * The return of method may be an array
+   * @remote
+   * @return string[]
+   */
+  public static function members(){
+    return array("Joseph", "Paul");
+  }
+
+}
+```
+
+### Paginated Results
+TypeScript counts with an `inteface` for handling paginated results, called `PageResult`. Is generic and takes the type of the records they return.
+```php
+class Home{
+
+  /*
+   * Returns a page of people
+   * @remote
+   * @return PageResult<Person>
+   */
+  public static function members($page){
+    return DL::pageOf('Person', "SELECT * FROM person", $page);
+  }
+
+}
+```
 
 ## Throw Exceptions for Failure
 # TypeScript: Client Side
