@@ -1,4 +1,4 @@
-DataRecords are object representation of tables in your database. This records are ready to be transported between server and client, back and forth.
+DataRecords are *object representation* of **tables in your database**. This records are ready to be transported between server and client, back and forth.
 
 It saves you lots of time and error prone coding because you can easily manipulate your table records using object-oriented notation.
 
