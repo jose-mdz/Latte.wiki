@@ -2,7 +2,7 @@ DataRecords are object representation of tables in your database. This records a
 
 It saves you lots of time and error prone coding because you can easily manipulate your table records using object-oriented notation.
 
-Being a little dramatic, but considering how much of code out there goes, the typical example of how to insert a record in the table product whould look like:
+Being a little dramatic, but considering how your typical example goes, how to insert a record in the table `product` whould look like:
 ```php
 $servername = "localhost";
 $username = "username";
