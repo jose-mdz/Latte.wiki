@@ -14,7 +14,7 @@ The examples on this page assume you have a table named **product** with the fol
 |price|float|
 
 #Auto Incremental Values
-In order to work, all tables you declare as records for Latte should have an auto-increment unique key.
+In order to work, all tables you declare as records for Latte **must have an auto-increment** unique key.
 At the moment latte will not throw a warning when an auto-increment key is not present in the table, but the behavior of the record will be erroneous. 
 
 #Declaring Records in `module.json`
