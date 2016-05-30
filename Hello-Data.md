@@ -48,6 +48,8 @@ You declared three important things here:
 - **Records you use**. It doesn't matter how may tables are on your database, latte will create records code for the ones you declare here.
 - **Use of `latte.data`**. The data layer is located on this module.
 
+You can know more about what you may declare on [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
+
 #Compile
 - Take a look to your `app` module files. They should look like this:
 ```
