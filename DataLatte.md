@@ -196,7 +196,7 @@ For example, lets assume that additional to the product table, you have the foll
 |idproduct|int|
 |qty|float|
 
-You may retrieve the product with the attached values of `stock` and `purchase` like this:
+You may retrieve the product with the attached object of `stock`:
 ```php
 // Get product with *stock* entry
 $product = DL::oneOf('Product, Stock', "
@@ -209,6 +209,7 @@ $product = DL::oneOf('Product, Stock', "
 // Echo the amount of stock
 echo $product->stock->qty;
 ```
+Or you may retrieve the product with the attached values of `stock` and `purchase`:
 ```php
 // Get product with *stock* and **purchase** entry
 $product = DL::oneOf('Product, Stock, Purchase', "
@@ -223,6 +224,22 @@ $product = DL::oneOf('Product, Stock, Purchase', "
 echo $product->stock->qty;
 echo $product->purchase->qty;
 
+```
+In the examples above, Latte decided the name for the properties of attached objects, by converting the record name to the name of the table the record represents. 
+
+You can specify the name of the variable on the object by specifying the name after the record name. This also implies the SQL should have the name of the alias implied:
+
+```php
+// Get product with *stock* entry
+$product = DL::oneOf('Product, Stock s', "
+  SELECT *
+  FROM product
+    INNER JOIN stock as 's' USING (idproduct)
+  WHERE idproduct = 1981
+");
+
+// Echo the amount of stock
+echo $product->s->qty;
 ```
 
 ##The `#COLUMNS` Wildcard
