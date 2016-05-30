@@ -39,8 +39,14 @@ Use the names you want the final records to have. Let's say there is another tab
 ```
 This way, the record files will be named `ProductTag.php` and `ProductTag.ts`, and the names of the classes on both PHP and Typescript will be `ProductTag`. The name of the table in MySQL can keep its naming in all lowercase with no interfering functionality.
 
+#Auto Generated Files
+When you compile your module with a records declaration, `xlatte` will look for the names of the records and create files for them if they are not present.
+- For **PHP**, files will be created on the `latte/module/php` folder.
+- For **TypeScript**, files will be created on the `latte/module/ts/records` folder, because there is usually much more logic than the one of Records in the client side.
+
 #Records in PHP
 The records in PHP are generated directly on the `latte/module/php` folder.
+
 ##`insert()`, `update()`, and `save()`
 
 ##`delete()`
