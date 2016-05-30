@@ -2,6 +2,7 @@
 `DataLatte` is the main PHP class where all data related action happens. This class is responsible for making SQL queries, managing the database connections, and retrieving records.
 
 All the examples on this page assume you have a table named **product** with the following specification
+
 |Field|Type|Extra
 |---|---|---
 |idproduct|int|auto_increment
