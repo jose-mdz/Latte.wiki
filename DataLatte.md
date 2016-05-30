@@ -3,6 +3,8 @@
 
 All the examples on this page assume you have a table named **product** with the following specification
 
+**Table `product`**
+
 |Field|Type|Extra
 |---|---|---
 |idproduct|int|auto_increment
