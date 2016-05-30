@@ -36,10 +36,37 @@ DL::$current = $connectionCache;
 ```
 
 #Submitting SQL
+`DataLatte` is designed for you to have SQL freedom around your coding. *Beware* of potential security risks and use this responsibly in your code.
 
-##`DL::update()`
+##`update()`
+Makes a typical update query to the database.
+
+```php
+// Increase prices of products red by 10%
+DL::update("
+  UPDATE product
+  SET price = price * 0.1
+");
+```
+
 ##`DL::getSingle()`
+This statement is useful for getting the result of a **one value** statement. 
+```php
+// Retrieve the current date and time
+$dateTime = DL::update("SELECT NOW()");
+```
 ##getCache()
+This query catches all data in an array structure.
+```php
+// Retrieve products
+$data = DL::update("
+  SELECT *
+  FROM product 
+");
+
+// Returns an array with product values
+
+```
 #Retrieving Records
 ##arrayOf
 ##oneOf
