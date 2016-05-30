@@ -107,7 +107,8 @@ module latte{
 ```
 - Go to your MySQL client and check the contents of the `person` table.
 - Yeah. It was that easy.
-> **Security Concern*** Never use this code on production.
+
+> **Security Warning*** Never use this code on production.
 > <br>Further reading this documentation will teach you how to secure your records.
 
 #Time to Write SQL
@@ -149,4 +150,8 @@ Although you only added one method, there is a log going on here:
 ```
 The result on the console should be an array of one element, the `Person` object we just inserted.
 
+What happened?
+- In the PHP class, you declared the `catalog` method as `@remote` this tells Latte that it should accept remote calls, this means, not from PHP. You can learn more about this in [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls).
+- Calling the `catalog()` method from JavaScript returns a Message Object, who knows how to make the remote call.
+- When sending the call, you receive the data returned by the method in the *callback*.
 [TODO: Finish this]
