@@ -31,7 +31,7 @@ DataRecord.canUpdate()
 ||false|true|true
 ||true|true|true
 
-**Example 1***: Record responds false to `canUpdate`:
+**Example 1**: Record responds false to `canUpdate`:
 ```php
 // Class declaration
 class Person extends personBase{
@@ -58,7 +58,17 @@ person.remove(() => { log('Success!') })
 ```
 
 #Preventors Have The Final Say
+It doesn't matter what the global gateways or the DataRecord permissions say, if a preventor cancels the operation, the operation **will be cancelled**.
 
-
+```php
+/*
+ * Cancels updating of the record
+ */
+public function onUpdating(){
+   // There is no way to go against this cancellation
+   return false;
+}
+```
 
 #Protecting the Database Connection Settings
+On your [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification) file use the `file` attribute inside the `connection` section to specify a secured file with the password of your connection.
