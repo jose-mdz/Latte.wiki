@@ -238,10 +238,10 @@ You usually use the `Message` class when you want to **send several `RemoteCall`
 Message.sendCalls([
 
   // Call to check for Joe
-  Home.isMember('Joe').send( (r) => { log(r) }  ),
+  Home.isMember('Joe').withHandlers( (r) => { log(r) }  ),
 
   // Call to check for Paul
-  Home.isMember('Paul').send( (r) => { log(r) } )
+  Home.isMember('Paul').withHandlers( (r) => { log(r) } )
 
 ])
 ```
