@@ -4,7 +4,7 @@ Security is a major concern in the design of Latte. You have to know what doors 
 This gateways are static properties you may set directly to the `DataLatte` (or `DL`) object. Whenever this global gateways are open, the **permission will be open**
 
 |Gateway|Default Value| Recommended Production Value
-|---|---|
+|---|---|---
 |globalCanDelete|false|false
 |globalCanInsert|true|false
 |globalCanUpdate|true|false
