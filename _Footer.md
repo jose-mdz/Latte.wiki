@@ -1,1 +1,1 @@
-2016 Jose Menendez Poo [menendezpoo.com](http://menendezpoo.com)
+2016 Jose Menendez [menendezpoo.com](http://menendezpoo.com)
