@@ -1,5 +1,7 @@
 Latte provides a mechanism to seamlessly communicate your PHP code with your TypeScript code. The idea behind this is based on Remote Method Invocation (RMI).
 
+You used Latte's Remote Call technology on the [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data) tutorial.
+
 This means that some *methods* on your PHP code may be called directly from the client using JavaScript. Even by other kind of client, as long as an interface is developed in order to to so. It's designed to behave like fully capable REST service provider.
 
 # PHP: Server Side
@@ -283,3 +285,6 @@ Sometimes when the PHP configuration doesn't allow verbosity of errors, the resu
 ```
 > Empty Response.
 ```
+
+###Request URL
+If you are having an 404 error when sending messages, you may have to review your [configurable URLs](https://github.com/menendezpoo/Latte/wiki/Configurable-URLs)
