@@ -73,6 +73,8 @@ For example, the release of the `latte.ui` module is in the directory:
 You can place a file named `_onLoad.php` on the `latte/module/php` directory.
 
 This file can have any initialization you need to perform in your module, like for example:
+
+- Constant declaration
 - Includes of third party components
 - [Security](https://github.com/menendezpoo/Latte/wiki/Data-Security) Initialization
 
