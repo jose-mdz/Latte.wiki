@@ -246,6 +246,8 @@ Message.sendCalls([
 ])
 ```
 
+In this example, the Message carried both calls and execute them in the server, making only one full trip to the server.
+
 ## When Things Go Wrong
 ###Network Availability
 ###PHP Errors
