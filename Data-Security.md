@@ -14,25 +14,7 @@ This gateways are static properties you may set directly to the `DataLatte` (or 
 DataLatte::$globalCanDelete = true;
 ```
 
-**Example 1**:
-```php
 
-class Person extends personBase{
-  
-   // Deny Deletion
-   public function canDelete(){ return false; }
-
-}
-
-// Bring person with id 1981
-$p = Person::byAuto(1981);
-
-// Delete person
-
-/// Allow Delete Gateway
-DataLatte::$globalCanDelete = true;
-
-```
 
 #DataRecord Permissions
 DataRecord.canDelete()
@@ -43,12 +25,40 @@ DataRecord.canUpdate()
 
 ||Gateway permission|DataRecord Permission|Operation Allowed
 |---|----|----|---
-|Code|`DL::$gobalInsert`|`Record->canInsert`
+|Code:|`DL::$gobalInsert`|`Record->canInsert`
 ||false|false|false
 ||true|false|true
 ||false|true|true
 ||true|true|true
 
-#Last Filter For
+**Example 1***: Record responds false to `canUpdate`:
+```php
+// Class declaration
+class Person extends personBase{
+  
+   // Deny Deletion
+   public function canUpdate(){ return false; }
+
+}
+```
+Somewhere else in the initialization code ([_onLoad.php](https://github.com/menendezpoo/Latte/wiki/Modules#handling-module-load)):
+```php
+
+// Initialization on the code
+DataLatte::$globalCanUpdate = true;
+
+```
+
+Somewhere in TypeScript ... `person` is a `Person` DataRecord.
+```typescript
+// Delete the person record
+// This will be allowed!
+person.remove(() => { log('Success!') })
+
+```
+
+#Preventors Have The Final Say
+
+
 
 #Protecting the Database Connection Settings
