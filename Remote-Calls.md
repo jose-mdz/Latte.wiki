@@ -272,7 +272,7 @@ Home.isMember('Joe').send(
 When something goes wrong in the server and the response is not in JSON format, Latte will automatically place the output of the server in the console for you to know what went wrong.
 
 ```
-> Exception in class Home: Object not found in Home.ts
+> Exception in class Home: Object not found in Home.php
   at line ....
   at line ....
 ```
