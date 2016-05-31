@@ -271,6 +271,12 @@ Home.isMember('Joe').send(
 ###Debugging PHP From JavaScript Console
 When something goes wrong in the server and the response is not in JSON format, Latte will automatically place the output of the server in the console for you to know what went wrong.
 
+```
+> Exception in class Home: Object not found in Home.ts
+  at line ....
+  at line ....
+```
+
 ###Empty Response
 Sometimes when the PHP configuration doesn't allow verbosity of errors, the result page is just a blank page. For this reason, when the output of a request of a `Message` is null, latte will print the following line in the console:
 
