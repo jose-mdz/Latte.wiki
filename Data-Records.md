@@ -224,6 +224,7 @@ The following methods can be overridden to *prepare or prevent* the insertion, u
 - `onDeleting()`
 
 > 🔒 Note that **Preventors** have the last call when deciding if an operation should be aborted. If a preventor cancels the operation, it will not matter what [security permissions](https://github.com/menendezpoo/Latte/wiki/Data-Security) are open. Operation **will be cancelled**.
+
 All of these methods **can return `false` in order to cancel** the operation like the following example:
 ```php
 class Product extends productBase{
