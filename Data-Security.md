@@ -9,7 +9,12 @@ This gateways are static properties you may set directly to the `DataLatte` (or 
 |`globalCanInsert`|true|false
 |`globalCanUpdate`|true|false
 
-Examples:
+```php
+/// Allow Delete Gateway
+DataLatte::$globalCanDelete = true;
+```
+
+**Example 1**:
 ```php
 
 class Person extends personBase{
@@ -26,8 +31,6 @@ $p = Person::byAuto(1981);
 
 /// Allow Delete Gateway
 DataLatte::$globalCanDelete = true;
-
-[TODO]
 
 ```
 
