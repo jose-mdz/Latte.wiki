@@ -206,7 +206,7 @@ Home.isMember('Joe').send(
 ```
 The `send` method wraps the call in a Message object and sends it away.
 
-####Assigning handlers to a `RemoteCall`
+####Assigning Handlers to a `RemoteCall`
 You can go line by line assigning handlers to the call:
 ```typescript
 var call = Home.isMember('Joe')
@@ -230,6 +230,21 @@ var call:RemoteCall<boolean> = Home.isMember('Joe').withHandlers(
 
 ## Message Class
 The message class is in charge of sending `RemoteCall` objects to the server, and receiving `RemoteResponse` objects. This all can be seamless to you.
+
+You usually use the `Message` class when you want to **send several `RemoteCall` objects at once**. To achieve this you may use the `sendCalls` static method of the class, who takes an array of `RemoteCall` objects as an argument:
+
+```typescript
+/// Send multiple calls at the same time to the server
+Message.sendCalls([
+
+  // Call to check for Joe
+  Home.isMember('Joe').send( (r) => { log(r) }  ),
+
+  // Call to check for Paul
+  Home.isMember('Paul').send( (r) => { log(r) } )
+
+])
+```
 
 ## When Things Go Wrong
 ###Network Availability
