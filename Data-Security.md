@@ -42,6 +42,7 @@ DataRecord.canUpdate()
 #Decision Table Gateway vs DataRecord Permissions
 
 ||Gateway permission|DataRecord Permission|Operation Allowed
+|---|----|----|---
 |Code|`DL::$gobalInsert`|`Record->canInsert`
 ||false|false|false
 ||true|false|true
