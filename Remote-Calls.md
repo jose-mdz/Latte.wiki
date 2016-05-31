@@ -196,19 +196,36 @@ All the methods generated automatically when compiling your module return a `Rem
 To directly send the remote call, use the `send` function. This function receives two optional arguments: `success` and `failure` wich are callbacks for both scenarios.
 ```typescript
 // Directly send a single RemoteCall
-Home.send(
+Home.isMember('Joe').send(
   // Success handler
   (b: boolean) => { log("Success") },
 
   // Failure handler
-  (error: string, code: number) => { log("Failure") }
+  () => { log("Failure") }
 )
 ```
 The `send` method wraps the call in a Message object and sends it away.
 
-####Assigning handlers to a remote call
+####Assigning handlers to a `RemoteCall`
+You can go line by line assigning handlers to the call:
 ```typescript
+var call = Home.isMember('Joe')
 
+// Assign success handler
+call.success.add((b: boolean) => { log("Success") })
+
+// Assign failure handler
+call.failure.add(() => { log("Failure") })
+```
+Or you can use the chainable method `withHandlers`
+```typescript
+var call:RemoteCall<boolean> = Home.isMember('Joe').withHandlers(
+  // Success handler
+  (b: boolean) => { log("Success") },
+
+  // Failure handler
+  () => { log("Failure") }
+)
 ```
 
 ## Message Class
