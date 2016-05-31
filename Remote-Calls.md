@@ -249,7 +249,31 @@ Message.sendCalls([
 In this example, the Message carried both calls and execute them in the server, making only one full trip to the server.
 
 ## When Things Go Wrong
+Unfortunately not everything always work as expected. Here are a few tips and tools to handle errors.
+
 ###Network Availability
-###PHP Errors
+When Latte detects that the message wasn't able to be delivered to the server, it sets to `false` a flag in the `Message` object named `networkAvailable`.
+
+```typescript
+// Directly send a single RemoteCall
+Home.isMember('Joe').send(
+  // Success handler
+  (b: boolean) => { log("Success") },
+
+  // Failure handler
+  () => { 
+     if(!Message.networkAvailable){
+        log("Can't reach the server")
+     }
+  }
+)
+```
 ###Debugging PHP From JavaScript Console
+When something goes wrong in the server and the response is not in JSON format, Latte will automatically place the output of the server in the console for you to know what went wrong.
+
 ###Empty Response
+Sometimes when the PHP configuration doesn't allow verbosity of errors, the result page is just a blank page. For this reason, when the output of a request of a `Message` is null, latte will print the following line in the console:
+
+```
+> Empty Response.
+```
