@@ -5,9 +5,9 @@ This gateways are static properties you may set directly to the `DataLatte` (or 
 
 |Gateway|Default Value| Recommended Production Value
 |---|---|---
-|globalCanDelete|false|false
-|globalCanInsert|true|false
-|globalCanUpdate|true|false
+|`globalCanDelete`|false|false
+|`globalCanInsert`|true|false
+|`globalCanUpdate`|true|false
 
 #DataRecord Permissions
 DataRecord.canDelete()
