@@ -50,3 +50,4 @@
 **Pro Level**
 - [Best Practices](https://github.com/menendezpoo/Latte/wiki/Best-Practices)
 - Setting up your IDE
+- [Configurable URLs](https://github.com/menendezpoo/Latte/wiki/Configurable-URLs)
