@@ -69,6 +69,12 @@ For example, the release of the `latte.ui` module is in the directory:
            📄 es.js
    
 ```
+#Handling Module Load
+You can place a file named `_onLoad.php` on the `latte/module/php` directory.
+
+This file can have any initialization you need to perform in your module, like for example:
+- Includes of third party components
+- [Security](https://github.com/menendezpoo/Latte/wiki/Data-Security) Initialization
 
 #TypeScript Single Namespace
 All the code in TypeScript is recommended to be programmed under the namespace `latte`. This allows you to reference your code without mentioning the module where its placed, but also gives you the responsibility to program choosing very carefully the names of your classes.
