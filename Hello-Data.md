@@ -3,6 +3,9 @@ This tutorial will guide you to have a good idea how to manage data with Latte, 
 #Set Up Project
 Following the same methodology you did in [Hello World](https://github.com/menendezpoo/Latte/wiki/Hello-World) set up a project named `Contacts` on the URL `http://contacts.local`.
 
+> 🔒**Security Warning** Never use code like this on production.
+> <br>Further reading this documentation will teach you how to secure your records.
+
 #Create Contacts Database
 - Go to your favorite MySQL tool and create a database named `contacts`
 - Create a table named `person` with the following specification:
@@ -114,9 +117,6 @@ module latte{
 ```
 - Go to your MySQL client and check the contents of the `person` table.
 - Yeah. It was that easy.
-
-> **Security Warning** Never use this code on production.
-> <br>Further reading this documentation will teach you how to secure your records.
 
 #Time to Write SQL
 - Go to the `Person.php` file and leave it like this:
