@@ -15,6 +15,7 @@
 
 **latte.ui**
 - [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI)
+- [About latte.ui](https://github.com/menendezpoo/Latte/wiki/About-latte.ui)
 - Items
 - Views
 - Overlays
