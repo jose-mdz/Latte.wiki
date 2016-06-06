@@ -4,6 +4,7 @@ The `latte.ui` best way to create complex UI in a streamlined way. It provides b
 Since it's structurally streamlined, its a natural good fit for backends.
 
 #UiElement Base Element
+All classes
 
 #Items, Views and Overlays
 
