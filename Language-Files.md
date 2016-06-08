@@ -100,3 +100,6 @@ echo sprintf($strings['helloS'], "John");
 // Will echo: 
 // Hello John!
 ```
+
+#String Collision
+String keys can't be repeated along modules. When you compile a module and it contains a repeated string key, a compiler "Duplicate Error" will be thrown. Consider engineering your modules carefully to avoid this.
