@@ -17,7 +17,7 @@
 - [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI)
 - [About latte.ui](https://github.com/menendezpoo/Latte/wiki/About-latte.ui)
 - Items
-- Views
+- [Views](https://github.com/menendezpoo/Latte/wiki/Views)
 - Overlays
 - Explorer
 - [ExplorerItem Overridables](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables)
