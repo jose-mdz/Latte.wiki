@@ -32,7 +32,7 @@ Call for loading children
  */
 getChildrenLoader(): RemoteCall<any>{
   return House.loadPeople().withHandlers((records: Person[]) => {
-    for(var i in records){
+    for(let i in records){
       this.children.add(new MyExplorerItem(records[i]));
     }
   });
@@ -141,7 +141,7 @@ The item automatically creates this items to represent them in the explorer, tho
  * @Override
  */
 createTreeItem(): TreeItem{
-  var item = super.createTreeItem()
+  let item = super.createTreeItem()
   item.css('background', 'red')
 }
 
@@ -150,7 +150,7 @@ createTreeItem(): TreeItem{
  * @Override
  */
 createListViewItem(): ListViewItem{
-  var item = super.createListViewItem()
+  let item = super.createListViewItem()
   item.css('background', 'red')
 }
 ```
