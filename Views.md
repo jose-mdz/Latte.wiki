@@ -3,6 +3,9 @@ Views are fragments of UI that contains other views, along with gizmos that make
 #TabView
 Basic usage of a TabView
 ```typescript
+/*
+ * Basic implementation of a TabView
+ */
 export class MyTabView extends TabView{
 
   tabDetail: TabItem
