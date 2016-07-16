@@ -13,17 +13,23 @@ export class MyTabView extends TabView{
 
   constructor(){
 
-    this.detailView = new View()
-    this.otherView = new View() 
+     // Initialize Views
+     this.detailView = new View()
+     this.otherView = new View() 
 
+     // Initialize and add tabs
      this.tabs.addArray([
        this.tabDetail = new TabItem("Detail")
        this.tabDetail = new TabItem("Other")
      ])
 
+     // Select default tab
      this.selectedTab = this.tabDetail;
   }
 
+  /*
+   * Override. Handle tab change.
+   */
   onSelectedTabChanged(){
     super.onSelectedTabChanged();
 
