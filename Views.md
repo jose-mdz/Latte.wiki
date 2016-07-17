@@ -19,6 +19,22 @@ parentView.view = newView;
 | 7 |Hides Current   |            |            |
 | 8 |                |`onHidden()`|            |
 
+## Changes & Saving
+Views can be aware of **unsaved changes**. By affecting the `unsavedChanges` property, the view will know that something is pendent to save.
+
+```typescript
+class MyView extends View{
+
+  /*
+   * Override this to save the changes of the view.
+   * You must set unsavedChanges property to false manually.
+   */
+  onSaveChanges(){
+      myDataObject.save(() => this.unsavedChanges = false)
+  }
+
+}
+```
 
 ##TabView
 Basic usage of a TabView
@@ -42,7 +58,7 @@ export class MyTabView extends TabView{
 
      // Initialize and add tabs
      this.tabs.addArray([
-       this.tabDetail = new TabItem("Detail")
+       this.tabDetail = new TabItem("Detail"),
        this.tabDetail = new TabItem("Other")
      ])
 
