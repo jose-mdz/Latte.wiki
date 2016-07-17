@@ -11,6 +11,7 @@ In the last example, calls should occur in the following order:
 
 |   |Parent View     |Current View|New View    |
 |---|----------------|------------|------------|
+| 0 |Appends New View|            |            |
 | 1 |                |`onUnload()`|            |  
 | 2 |                |            |`onLoad()`  |  
 | 3 |Appends New View|            |            |
