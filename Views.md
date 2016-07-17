@@ -7,6 +7,7 @@ Views may contain other views through its `container` property.
 // Assuming there is a *currentView*
 parentView.view = newView;
 ```
+In the last example, calls should occur in the following order:
 
 |   |Parent View     |Current View|New View    |
 |---|----------------|------------|------------|
