@@ -13,11 +13,11 @@ parentView.view = newView;
 | 1 |                |onUnload()  |          |  
 | 2 |                |            |onLoad()  |  
 | 3 |Appends New View|            |          |
-| 3 |                |            |onLayout()|  
-| 3 |Shows New View  |            |          |
-| 3 |                |            |onShown() |
-| 3 |Hides Current   |            |          |
-| 3 |                |onHidden()  |          |
+| 4 |                |            |onLayout()|  
+| 5 |Shows New View  |            |          |
+| 6 |                |            |onShown() |
+| 7 |Hides Current   |            |          |
+| 8 |                |onHidden()  |          |
 
 
 ##TabView
