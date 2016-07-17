@@ -1,7 +1,24 @@
 Views are fragments of UI that contains other views, along with gizmos that make them useful for specific things.
 
 ##View Life Cycle
-Views may contain other views through its `container` property[HERE].
+Views may contain other views through its `container` property.
+
+```typescript
+// Assuming there is a *currentView*
+parentView.view = newView;
+```
+
+|   |Parent View     |Current View|New View  |
+|---|----------------|------------|----------|
+| 1 |                |onUnload()  |          |  
+| 2 |                |            |onLoad()  |  
+| 3 |Appends New View|            |          |
+| 3 |                |            |onLayout()|  
+| 3 |Shows New View  |            |          |
+| 3 |                |            |onShown() |
+| 3 |Hides Current   |            |          |
+| 3 |                |onHidden()  |          |
+
 
 ##TabView
 Basic usage of a TabView
