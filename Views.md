@@ -8,16 +8,16 @@ Views may contain other views through its `container` property.
 parentView.view = newView;
 ```
 
-|   |Parent View     |Current View|New View  |
-|---|----------------|------------|----------|
-| 1 |                |onUnload()  |          |  
-| 2 |                |            |onLoad()  |  
-| 3 |Appends New View|            |          |
-| 4 |                |            |onLayout()|  
-| 5 |Shows New View  |            |          |
-| 6 |                |            |onShown() |
-| 7 |Hides Current   |            |          |
-| 8 |                |onHidden()  |          |
+|   |Parent View     |Current View|New View    |
+|---|----------------|------------|------------|
+| 1 |                |`onUnload()`|            |  
+| 2 |                |            |`onLoad()`  |  
+| 3 |Appends New View|            |            |
+| 4 |                |            |`onLayout()`|  
+| 5 |Shows New View  |            |            |
+| 6 |                |            |`onShown()` |
+| 7 |Hides Current   |            |            |
+| 8 |                |`onHidden()`|            |
 
 
 ##TabView
