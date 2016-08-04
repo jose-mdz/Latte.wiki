@@ -13,6 +13,7 @@ The following fields can be used to mark metadata on records specification
   * `integer`
   * `float`
   * `boolean`
+  * `switch` (iOS Style)
   * `password`
   * `date`
   * `time`
