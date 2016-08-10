@@ -37,6 +37,25 @@ class MyView extends View{
 }
 ```
 
+####The `View` Class Implements `ISaveContainer`
+In order for the `View` object to keep track of the changes that happen inside of it. For example:
+```typescript
+class MyView extends ColumnView{
+
+  f: FormItem
+
+  constructor(){
+    f = new FormItem()
+
+    // Add the Form to the save items
+    //  so the view can be aware of changes 
+    //  made to its input items.
+    this.saveItems.add(f)
+  }  
+
+}
+```
+
 ##DialogView
 Dialog view is used to present dialogs to the user.
 ###`DialogView.input()`
