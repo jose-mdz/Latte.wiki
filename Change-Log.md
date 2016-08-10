@@ -1,5 +1,6 @@
 August 10, 2016
- - 🔴 Introduction of `IRecordMeta` and `IInput` interfaces. To compile make sure all your records say they comply:
+
+🔴 **You will get compile errors**. Introduction of `IRecordMeta` and `IInput` interfaces. To compile make sure all your records say they comply:
 ```typescript
 // Before
 getMetadata(){
