@@ -37,6 +37,40 @@ class MyView extends View{
 }
 ```
 
+##DialogView
+Dialog view is used to present dialogs to the user.
+###`DialogView.input()`
+Presents inputs to the user. You can quickly set up the dialog by specifying:
+- Title for dialog
+- `IInput` fields
+- Validation logic (optional)
+- Save logic
+
+```typescript
+DialogView.input("Change Password",
+ {
+   password: {
+     text: "Choose a Password",
+     type: 'password'
+   },
+   confirm: {
+     text: "Confirm Password",
+     type: 'password'
+   }
+ },
+ // Validation logic
+ (values, inputs){
+    // Password should be longer than 5 chars
+    inputs['password'].valid = values['password'].length >= 5;
+
+    // Passwords should match
+    inputs['confirm'].valid = values['password'] == values['confirm'];
+ }
+ // Save
+```
+
+####Validating the form
+
 ##TabView
 Basic usage of a TabView
 ```typescript
