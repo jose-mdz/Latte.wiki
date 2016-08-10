@@ -1,4 +1,4 @@
-#Naming
+#About Code
 
 ##`boolean` Read-only properties
 When creating a boolean read-only property, use a `is` prefix, e.g.:
@@ -8,14 +8,16 @@ get isValid(): boolean{
 }
 ```
 
-#Record Design
+##Record Design
 - Avoid placing server-going logic in regular properties or methods. Deliver al server functionality through the `@remote` methods
 
-#One Class Per File
+#About Projects
+
+##One Class Per File
 - ts/ folder: One class per file. Not following this guideline should lead to errors in compiling because of reference between classes.
 
 
-#Avoid Messy Project Workspaces
+##Avoid Messy Project Workspaces
 Let's say you have an awesome-script.php file that handles a very specific task on your project.
 
 Don't do this:
