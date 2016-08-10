@@ -74,7 +74,7 @@ DialogView.input("Change Password",
 ```
 ####Validation
 The validation process is processed as follows:
-- If result of validation is a boolean, this will be taken as validation process.
+- If result of validation is a `boolean`, this will be taken as validation process.
 - If no result of validation, the `isValid` flag of the form will be checked.
 - If result is a `callback`, then the process will be repeated after executing the callback.
 
