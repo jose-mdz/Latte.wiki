@@ -63,10 +63,10 @@ DialogView.input("Change Password",
  // Validation logic
  (values, inputs){
     // Password should be longer than 5 chars
-    inputs['password'].valid = values['password'].length >= 5;
+    inputs['password'].valid = values['password'].length >= 5
 
     // Passwords should match
-    inputs['confirm'].valid = values['password'] == values['confirm'];
+    inputs['confirm'].valid = values['password'] == values['confirm']
  },
  // Save
  (values) => {
