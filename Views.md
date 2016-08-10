@@ -65,11 +65,33 @@ DialogView.input("Change Password",
 
     // Passwords should match
     inputs['confirm'].valid = values['password'] == values['confirm'];
- }
+ },
  // Save
+ (values) => {
+    this.savePassword(values['password']);
+ }
+);
 ```
+####Validation
+The validation process is processed as follows:
+- If result of validation is a boolean, this will be taken as validation process.
+- If no result of validation, the `isValid` flag of the form will be checked.
+- If result is a `callback`, then the process will be repeated after executing the callback.
 
-####Validating the form
+####Validating the form through a callback
+When validating, instead of returning a boolean you may return a callback to indicate further operations need to be performed to validate the form. Then the execution will proceed to call the `save` callback.
+
+Example, imagine for the password dialog, that when validating you need to get to the server to check if the `current` password is valid. In this case the return of the validation callback should be another callback.
+```typescript
+ // Validate
+ (values, inputs){
+    return (callback) => {
+      user.checkPasswordIsValid(values['current'].send((wasValid: boolean) => {
+        inputs['current'].valid = wasValid;
+      });
+    }
+ }
+```
 
 ##TabView
 Basic usage of a TabView
