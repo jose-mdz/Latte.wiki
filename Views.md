@@ -70,7 +70,7 @@ DialogView.input("Change Password",
  },
  // Save
  (values) => {
-    this.savePassword(values['password']);
+    this.savePassword(values['password'])
  }
 );
 ```
