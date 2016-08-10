@@ -1,3 +1,13 @@
+#Naming Properties
+
+##`boolean` Read-only properties
+When creating a boolean read-only property, use a `is` prefix, e.g.:
+```typescript
+get isValid(): boolean{
+  return true;
+}
+```
+
 #One Class Per File
 - ts/ folder: One class per file. Not following this guideline should lead to errors in compiling because of reference between classes.
 
