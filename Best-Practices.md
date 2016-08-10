@@ -1,4 +1,4 @@
-#Naming Properties
+#Naming
 
 ##`boolean` Read-only properties
 When creating a boolean read-only property, use a `is` prefix, e.g.:
@@ -7,6 +7,9 @@ get isValid(): boolean{
   return true;
 }
 ```
+
+#Record Design
+- Avoid placing server-going logic in regular properties or methods. Deliver al server functionality through the `@remote` methods
 
 #One Class Per File
 - ts/ folder: One class per file. Not following this guideline should lead to errors in compiling because of reference between classes.
