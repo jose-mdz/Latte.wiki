@@ -81,7 +81,7 @@ The validation process is processed as follows:
 ####Validating the form through a callback
 When validating, instead of returning a boolean you may return a callback to indicate further operations need to be performed to validate the form. Then the execution will proceed to call the `save` callback.
 
-Example, imagine for the password dialog, that when validating you need to get to the server to check if the `current` password is valid. In this case the return of the validation callback should be another callback.
+For example, imagine for the password dialog, that when validating you need to get to the server to check if the `current` password is valid. In this case the return of the validation callback should be another callback.
 ```typescript
  // Validate
  (values, inputs){
@@ -92,6 +92,7 @@ Example, imagine for the password dialog, that when validating you need to get t
     }
  }
 ```
+In this example, the code in the `Dialog.input` method will automatically call the handler, disable the dialog while the callback is being executed, and enable the dialog once the callback has completed. The treatment given to the result works just as originally intended, you may return a `boolean` to indicate validation success, or return nothing to let the form's `isValid` flag determine the valid state of the data.
 
 ##TabView
 Basic usage of a TabView
