@@ -40,7 +40,9 @@ class MyView extends View{
 ##DialogView
 Dialog view is used to present dialogs to the user.
 ###`DialogView.input()`
+This method is a very powerful yet practical way to ask the user for input data in a dialog.
 Presents inputs to the user. You can quickly set up the dialog by specifying:
+
 - Title for dialog
 - `IInput` fields
 - Validation logic (optional)
@@ -73,7 +75,13 @@ DialogView.input("Change Password",
 );
 ```
 ####Validation
-The validation process is processed as follows:
+The validation callback passes two arguments:
+- `values` An object with the values of the inputs
+- `inputs` An object with the `InputItem` objects of the inputs
+
+You should take advantage of these two objects to check for the validity of the entered data by the user.
+
+The validation result is processed as follows:
 - If result of validation is a `boolean`, this will be taken as validation process.
 - If no result of validation, the `isValid` flag of the form will be checked.
 - If result is a `callback`, then the process will be repeated after executing the callback.
