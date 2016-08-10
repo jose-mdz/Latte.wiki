@@ -86,7 +86,7 @@ The validation result is processed as follows:
 - If no result of validation, the `isValid` flag of the form will be checked.
 - If result is a `callback`, then the process will be repeated after executing the callback.
 
-####Validating the form through a callback
+####Validating the Form Through a Callback
 When validating, instead of returning a boolean you may return a callback to indicate further operations need to be performed to validate the form. Then the execution will proceed to call the `save` callback.
 
 For example, imagine for the password dialog, that when validating you need to get to the server to check if the `current` password is valid. In this case the return of the validation callback should be another callback.
