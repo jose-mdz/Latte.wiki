@@ -55,3 +55,5 @@
 
 **The Project**
 - [Change Log](https://github.com/menendezpoo/Latte/wiki/Change-Log)
+- How to Collaborate
+- Roadmap
