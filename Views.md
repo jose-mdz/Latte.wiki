@@ -93,8 +93,14 @@ For example, imagine for the password dialog, that when validating you need to g
 ```typescript
  // Validate
  (values, inputs){
+
+    // Instead of returning a boolean, return a callback
     return (callback) => {
+
+      // Go to the server to check for validity of data
       user.checkPasswordIsValid(values['current'].send((wasValid: boolean) => {
+
+        // Affect the valid flag of the input to reflect valid state of data
         inputs['current'].valid = wasValid;
       });
     }
