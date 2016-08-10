@@ -9,7 +9,7 @@ get isValid(): boolean{
 ```
 
 ##Record Design
-- Avoid placing server-going logic in regular properties or methods. Deliver al server functionality through the `@remote` methods
+- Avoid placing server-going logic in regular properties or methods. Deliver all server functionality through the `@remote` methods
 
 #About Projects
 
