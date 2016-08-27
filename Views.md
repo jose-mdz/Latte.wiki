@@ -121,6 +121,9 @@ For example, imagine for the password dialog, that when validating you need to g
 
         // Affect the valid flag of the input to reflect state of data
         inputs['current'].valid = wasValid
+
+        // Execute callback to inform validation has ended
+        callback();
       })
     }
  }
