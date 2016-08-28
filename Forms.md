@@ -1,9 +1,9 @@
 Forms are basic components of every application used for asking input of some sort, and latte has powerful forms tools. In order to understand this tools you should get a grasp of the following.
 
-- ValueItem. Basic items who represent a value of a specific type.
-- InputItem. Basic items who compose inputs in a form.
-- FormItem. A form is composed of input items. 
-- FormView. Wraps the `FormItem` to use it as a `View`.
+- [ValueItem](https://github.com/menendezpoo/Latte/wiki/Forms#valueitem). Basic items who represent a value of a specific type.
+- [InputItem](https://github.com/menendezpoo/Latte/wiki/Forms#inputitem). Basic items who compose inputs in a form.
+- [FormItem](https://github.com/menendezpoo/Latte/wiki/Forms#formitem). A form is composed of input items. 
+- [FormView](https://github.com/menendezpoo/Latte/wiki/Forms#formview). Wraps the `FormItem` to use it as a `View`.
 
 #ValueItem
 
