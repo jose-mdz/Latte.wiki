@@ -25,7 +25,7 @@
 **latte.data.ui**
 - Hello Data UI
 - DataRecord data-binding
-- Forms
+- [Forms](https://github.com/menendezpoo/Latte/wiki/Forms)
 - Children Management
 - Grid
 - [DataRecords UI](https://github.com/menendezpoo/Latte/wiki/DataRecords-UI)
