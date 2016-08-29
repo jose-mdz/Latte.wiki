@@ -48,6 +48,12 @@ This example features the following parts:
 - **Value as a string**. Returns a `string` representation of the value of the control.
 
 #InputItem
+InputItems are what Forms are composed of. 
+- Input items are composed by a label and a value.
+- They can be *read-only*.
+- They can be horizontally or vertically oriented.
+
+
 
 #FormItem
 
