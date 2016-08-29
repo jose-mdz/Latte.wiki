@@ -2,8 +2,7 @@ Forms are basic components of every application used for asking input of some so
 
 - [ValueItem](https://github.com/menendezpoo/Latte/wiki/Forms#valueitem). Basic items who represent a value of a specific type.
 - [InputItem](https://github.com/menendezpoo/Latte/wiki/Forms#inputitem). Basic items who compose inputs in a form.
-- [FormItem](https://github.com/menendezpoo/Latte/wiki/Forms#formitem). A form is composed of input items. 
-- [FormView](https://github.com/menendezpoo/Latte/wiki/Forms#formview). Wraps the `FormItem` to use it as a `View`.
+- [FormItem & FormView](https://github.com/menendezpoo/Latte/wiki/Forms#formitem--formview). Forms hold inputs to ask for values, or show them.
 
 #ValueItem
 
