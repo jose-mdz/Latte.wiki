@@ -19,13 +19,14 @@
 - Items
 - [Views](https://github.com/menendezpoo/Latte/wiki/Views)
 - Overlays
+- [Forms](https://github.com/menendezpoo/Latte/wiki/Forms)
 - Explorer
 - [ExplorerItem Overridables](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables)
 
 **latte.data.ui**
 - Hello Data UI
 - DataRecord data-binding
-- [Forms](https://github.com/menendezpoo/Latte/wiki/Forms)
+- DataRecord Forms
 - Children Management
 - Grid
 - [DataRecords UI](https://github.com/menendezpoo/Latte/wiki/DataRecords-UI)
