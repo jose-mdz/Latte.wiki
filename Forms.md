@@ -55,6 +55,48 @@ InputItems are what Forms are composed of.
 - They can visually indicate an **invalid** state.
 - They may have a separator on the bottom to hint visual grouping.
 
+InputItems are created by the kind of data you want them to represent. The following options are available for the `type` property of the item:
+
+`type` Value |  Generated `ValueItem`  | More
+-------------|-------------------------|------------
+label        | `LabelValueItem`        | 
+string       | `TextboxItem`           |
+text         | `TextboxItem`           | Allows multiline text
+password     | `TextboxItem`           | Hides passwords from screen
+html         | `HtmlEditorItem`        |
+number       | `TextboxItem`           | Allows only numeric values
+integer      | `TextboxItem`           | Allows only integer values
+float        | `TextboxItem`           | Allows only floating point values
+boolean      | `CheckboxItem`          |
+switch       | `SwitchItem`            | Visually different than checkboxes
+date         | `DatePickerItem`        | Hides time
+time         | `TimePickerItem`        |
+datetime     | `DatePickerItem`        |
+enumeration  | `ComboItem`             | Must specify `options`
+combo        | `ComboItem`             | Must specify `options`
+radio        | `RadioGroup`            | Must specify `options`
+flags        | `FlagsValueItem`        | Must specify `options`
+color        | `ColorValueItem`        | 
+record       | `DataRecordValueItem`   | Must specify `recordType`, `suggestionLoader`
+
+
+**InputItem Example 1**. Create an input item for a string.
+```typescript
+// Input for prompting the user with its name.
+let input = new InputItem(
+  "Enter your name",
+  'string',
+  'John Doe');
+```
+
+**InputItem Example 2**. Create an `InputItem` for a custom `ValueItem`.
+```typescript
+// MyValueItem is useful for asking for a special value
+let customValueItem = new MyValueItem();
+
+// Create InputItem for special value
+let inputItem = InputItem.fromItem("Enter your special value", customValueItem);
+```
 
 
 #FormItem
