@@ -99,6 +99,4 @@ let inputItem = InputItem.fromItem("Enter your special value", customValueItem);
 ```
 
 
-#FormItem
-
-#FormView
+#FormItem & FormView
