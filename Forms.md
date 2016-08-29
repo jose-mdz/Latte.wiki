@@ -52,6 +52,8 @@ InputItems are what Forms are composed of.
 - Input items are composed by a label and a value.
 - They can be *read-only*.
 - They can be horizontally or vertically oriented.
+- They can visually indicate an **invalid** state.
+- They may have a separator on the bottom to hint visual grouping.
 
 
 
