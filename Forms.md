@@ -48,3 +48,7 @@ This example features the following parts:
 - **Value as a string**. Returns a `string` representation of the value of the control.
 
 #InputItem
+
+#FormItem
+
+#FormView
