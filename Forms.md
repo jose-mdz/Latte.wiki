@@ -33,20 +33,6 @@ class MyValueItem extends ValueItem<boolean>{
     // If value is true, set class
     this.ensureClass('checked', this.value);
   }
-
-  /**
-   * Override
-   */ 
-  serialize(): string{
-    return this.value ? "1" : "0";
-  }
-
-  /**
-   * Override
-   */ 
-  unserialize(value: string){
-    this.value = !!parseInt(value);
-  }
   
   /**
    * Override
