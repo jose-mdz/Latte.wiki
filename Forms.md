@@ -60,7 +60,5 @@ This example features the following parts:
 - **Click handling**. Whenever the user clicks the item, the value will be alternated to its opposite value.
 - **Value changed**. Adds or removes the `checked` class to display accordingly visuals.
 - **Value as a string**. Returns a `string` representation of the value of the control.
-- **Serialization**. Returns the value as a serialized string (for storing in database).
-- **Unserialization**. Sets the value of the control from a serialized string.
 
 #InputItem
