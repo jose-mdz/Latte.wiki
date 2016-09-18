@@ -1,3 +1,12 @@
+- [Name & Icon of the Item](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#name--icon-of-the-item)
+- [Loading Children](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#loading-children)
+- [Adding Buttons or Items for Actions](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#adding-buttons-or-items-for-actions)
+- [Columns for ListView](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#columns-for-listview)
+- [Customizing Columns](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#customizing-columns)
+- [Item Deletion](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#item-deletion)
+- [Showing a Detail View](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#showing-a-detail-view)
+- [Modifying the TreeItem and ListViewItem](https://github.com/menendezpoo/Latte/wiki/ExplorerItem-Overridables#modifying-the-treeitem-and-listviewitem)
+
 ## Name & Icon of the Item
 ```typescript
 /**
