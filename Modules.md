@@ -48,6 +48,7 @@ The typical anatomy of a latte module directory looks like this:
 |`support/`|Contains mixed files like images or resources
 |`ts/`|Contains TypeScript classes
 |[`module.json`](https://github.com/menendezpoo/Latte/wiki/module.json-Specification)|Metadata about module
+|`view`|Contains Views (HTML and CSS files)
 
 >**Notes**
 >
