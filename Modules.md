@@ -37,6 +37,7 @@ The typical anatomy of a latte module directory looks like this:
    📁 php/
    📁 support/
    📁 ts/
+   📁 view/
    📄 module.json
 ```
 
