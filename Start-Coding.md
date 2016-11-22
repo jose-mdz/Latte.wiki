@@ -73,7 +73,7 @@ The initial `module-include` statement in the `module.json` refers only to the `
 
 #Time to Get Serious
 We strongly recommend following the `latte.data`, `latte.ui` and `latte.element` Hello World tutorials:
-- [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data). Because almost every project you will do requires a database.
-- [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI). Recommended for Backends.
+- [Hello Data](https://github.com/menendezpoo/Latte/wiki/Hello-Data). Data layer of Latte, including database access.
+- [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI). UI kit Recommended for Backends.
 - [Hello Element](https://github.com/menendezpoo/Latte/wiki/Hello-Element). Recommended for Frontends.
 
