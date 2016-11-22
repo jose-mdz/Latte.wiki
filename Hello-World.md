@@ -63,7 +63,7 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
     ServerName hello.local
 </VirtualHost>
 ```
-> **Important**: This configuration is not all the same in all Apache2 versions.
+> **Important**: This configuration is not always the same in all Apache2 versions.
 > <br>Please refer to https://httpd.apache.org/ to have further information on this.
 
 - Now you have to edit your hosts file, and add the `hello.local`
