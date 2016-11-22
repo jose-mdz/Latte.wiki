@@ -12,7 +12,7 @@ The best place to start may be the `index.php` file. The default contents of thi
  * It takes 3 lines to launch your app
  */
 
-/// Include DataLatte
+/// Initialize Latte
 include 'latte/latte.php';
 
 // Load App
@@ -24,7 +24,7 @@ $doc = new LatteDocument();
 
 Line by line:
 
-**Include DataLatte**
+**Include Latte**
 - This include should be on all your PHP scripts living outside a [Module](https://github.com/menendezpoo/Latte/wiki/Modules). This script initializes Latte itself.
 
 **Load App**
