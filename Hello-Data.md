@@ -1,3 +1,5 @@
+Latte.data has an [ORM](https://en.wikipedia.org/wiki/Object-relational_mapping) approach to data abstraction in order to have automatic legacy control over your database from your code, both in client and in server.
+
 This tutorial will guide you to have a good idea how to manage data with Latte, and we are sure you will find it extremely interesting.
 
 #Set Up Project
