@@ -100,14 +100,14 @@ The server side search method should look like something like this:
 ```php
     /**
      * @remote
-     * @param int $page
-     * @return PageResult<User>
+     * @param string $name
+     * @return User[]
      */
-    public static function search($page = 1){
-        return DL::pageOf('User', "
+    public static function search($name){
+        return DL::arrayOf('User', "
             SELECT #COLUMNS
             FROM user
-            ORDER BY created DESC
+            WHERE name LIKE '$name%'
         ", $page);
     }
 ```
