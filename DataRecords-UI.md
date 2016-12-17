@@ -69,17 +69,21 @@ Implement loader function:
  * @returns {*}
  */
 static suggestionLoader(){
-  return (d: DataRecordValueItem, callback: (items: Array<Item>) => any): Message  => {
 
-    return User.search(d.text).send((users: User[]) => {
-      var items: Array<Item> = [];
+  // Return the loader function
+  return (d: DataRecordValueItem, callback: (items: Item[]) => any): Message  => {
 
-      users.forEach((u: User) => {
-        var b = new ButtonItem(u.name);
-          b.click.add(() => { d.record = u });
-          items.push(b);
+    // Return search Message
+    return User.search(d.text).send((records: User[]) => {
+      // Items to return on callback
+      let items: Item[] = [];
+
+      // Add a button for each result hit
+      records.forEach((r: User) => {
+          items.push(new ButtonItem(r.name, null, () => d.record = u));
       });
 
+      // Callback to inform load completion
       callback.call(this, items)
 
      })
@@ -90,6 +94,22 @@ The suggestion loader is a function who receives the following arguments:
 - `DataRecordValue` The item issuing the request
 - `(items: Array<Item>) => any)` The callback to call when suggestions are ready
 - It must return a `Message` object to issue the request when necessary
+
+The server side search method should look like something like this:
+```php
+    /**
+     * @remote
+     * @param int $page
+     * @return PageResult<User>
+     */
+    public static function search($page = 1){
+        return DL::pageOf('User', "
+            SELECT #COLUMNS
+            FROM user
+            ORDER BY created DESC
+        ", $page);
+    }
+```
 
 ## Form Creation
 You can manipulate the automatic creation of the record's form by declaring one of this two methods:
