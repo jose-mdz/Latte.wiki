@@ -81,7 +81,7 @@ static suggestionLoader(){
 
       // Add a button for each result hit
       records.forEach((r: User) => {
-          items.push(new ButtonItem(r.name, null, () => d.record = u));
+          items.push(new ButtonItem(r.name, null, () => d.record = r));
       });
 
       // Callback to inform load completion
