@@ -75,6 +75,7 @@ static suggestionLoader(){
 
     // Return search Message
     return User.search(d.text).send((records: User[]) => {
+
       // Items to return on callback
       let items: Item[] = [];
 
