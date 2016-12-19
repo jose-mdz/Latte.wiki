@@ -108,7 +108,7 @@ The server side search method should look like something like this:
             SELECT #COLUMNS
             FROM user
             WHERE name LIKE '$name%'
-        ", $page);
+        ");
     }
 ```
 
