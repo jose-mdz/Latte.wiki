@@ -120,6 +120,21 @@ getItemForColumn(name: string): Item{
 ```
 This example creates a button item instead a typical label for the column.
 
+## Column Headers
+Column headers are provided as the parent of the items.
+```typescript
+   /**
+     * Provides 3 column headers for children
+     */
+    getColumnHeaders(): ColumnHeader[]{
+        return [
+            new ColumnHeader(strings.title, 150),
+            new ColumnHeader(strings.description),
+            new ColumnHeader(strings.name)
+        ];
+    }
+```
+
 ## Item Deletion
 Boolean indicating if item is allowed to be deleted. Default value is **false**
 ```typescript
