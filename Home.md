@@ -1,4 +1,4 @@
-#Welcome to Latte
+# Welcome to Latte
 
 Latte is a framework for building robust web applications. 
 
@@ -9,6 +9,6 @@ Latte is a framework for building robust web applications.
 - [Modules](/menendezpoo/Latte/wiki/Modules)
 - [Language](/menendezpoo/Latte/wiki/Language-Files)
 
-##Years of Knowledge at Hand
+## Years of Knowledge at Hand
 This framework contains more knowledge than tools, in the shape of patterns and other great concepts
 
