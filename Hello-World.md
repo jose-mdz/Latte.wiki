@@ -1,13 +1,13 @@
 Lets get started with a first project in Latte. At first, it may seem like a little work to get started with a project, but once you did it, you will be able to set up a new project in seconds.
 
-#Hello World Step by Step
+# Hello World Step by Step
 Of course the first project it's going to be a *Hello World* project.
 
-##Prepare Project
+## Prepare Project
 - Download a copy of [Latte](http://github.com/menendezpoo/Latte)
 - Rename directory from `Latte` to `HelloWorld`
 
-##Edit Main.ts
+## Edit Main.ts
 - Edit the file: `HelloWorld/latte/app/ts/📄Main.ts` and let it like this:
 ```typescript
 module latte {
@@ -30,7 +30,7 @@ module latte {
 }
 ```
 
-##Compile `app` module
+## Compile `app` module
 - Open a terminal, go to the directory `HelloWorld`
 - Enter `xlatte app`
 ```
@@ -39,7 +39,7 @@ $ xlatte app
 ```
 - If compilation is successful you should see no message.
 
-##Set up http://hello.local
+## Set up http://hello.local
 These instructions work on a typical XAMPP installation with Apache2 as the web server.
 You may have to adapt to your own configuration of Apache or Web Server of your choice.
 - Locate the path to your `📁HelloWorld` directory. Let's say its path is `path`
@@ -70,12 +70,12 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
 - Windows: `C:\Windows\System32\drivers\etc\hosts`
 - Mac / Unix: `/etc/hosts` 
 ```
-#My Hosts
+# My Hosts
 127.0.0.1     hello.local
 ```
 >**Important**: Altering your *hosts* file requires administrative privileges and do it at your own risk.
 
-##Run
+## Run
 - Go to your browser and type `http://hello.local`
 - Open the console of your browser.
 - **Be amazed by the console message** `Hello World`
