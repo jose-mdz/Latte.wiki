@@ -1,4 +1,4 @@
-#Technologies
+# Technologies
 You should be familiar with the following technologies:
 - Web Servers ([XAMPP](https://www.apachefriends.org/) will do just fine)
 - [Node.js](https://nodejs.org)
@@ -7,7 +7,7 @@ You should be familiar with the following technologies:
 - [MySQL](http://mysql.org)
 - [HTML5](https://w3.org/TR/html5/) / [CSS3](https://www.w3.org/standards/techs/css)
 
-#Setting up the Environment
+# Setting up the Environment
 Make Sure you have this things installed on your machine:
 - Web Server (running [PHP](http://php.net))
 - [MySQL](http://mysql.org/download)
