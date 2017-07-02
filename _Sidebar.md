@@ -35,7 +35,7 @@
 - [Hello Element](https://github.com/menendezpoo/Latte/wiki/Hello-Element)
 - General Mechanics
 - Element
-- Binding
+- [Binding](/menendezpoo/Latte/wiki/latte.element-Binding)
 
 **latte**
 - TypeScript: Core Functions
