@@ -90,6 +90,38 @@ static suggestionLoader(){
      })
   }
 }
+
+/**
+ * Shorter version
+ * Gets the suggestion loader
+ * @returns {*}
+ */
+static suggestionLoader(){
+
+  // Return the loader function
+  return (d: DataRecordValueItem, callback: (items: Item[]) => any): Message  => {
+
+    // Return search Message
+    return User.search(d.text).send((records: User[]) => {
+
+      // Items to return on callback
+      let items: Item[] = [];
+
+      // Add a button for each result hit
+      records.forEach((r: User) => {
+          items.push(new ButtonItem(r.name, null, () => d.record = r));
+      });
+
+      // Callback to inform load completion
+      callback.call(this,
+        records.map(
+          new ButtonItem(r.name, null, () => d.record = r)
+        )
+      );
+
+     })
+  }
+}
 ```
 The suggestion loader is a function who receives the following arguments:
 - `DataRecordValue` The item issuing the request
