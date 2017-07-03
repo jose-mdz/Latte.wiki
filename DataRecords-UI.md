@@ -106,7 +106,7 @@ static suggestionLoader(){
 
       // Callback to inform load completion
       callback.call(this,
-        records.map(
+        records.map( (r) =>
           new ButtonItem(r.name, null, () => d.record = r)
         )
       );
