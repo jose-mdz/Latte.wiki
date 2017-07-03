@@ -41,9 +41,11 @@ Call for loading children
  */
 getChildrenLoader(): RemoteCall<any>{
   return House.loadPeople().withHandlers((records: Person[]) => {
-    for(let i in records){
-      this.children.add(new MyExplorerItem(records[i]));
-    }
+    this.children.addArray(
+      records.map(
+        (r) => new MyExplorerItem(r)
+      )
+    );
   });
 }
 ```
