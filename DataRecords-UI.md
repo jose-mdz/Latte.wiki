@@ -104,14 +104,6 @@ static suggestionLoader(){
     // Return search Message
     return User.search(d.text).send((records: User[]) => {
 
-      // Items to return on callback
-      let items: Item[] = [];
-
-      // Add a button for each result hit
-      records.forEach((r: User) => {
-          items.push(new ButtonItem(r.name, null, () => d.record = r));
-      });
-
       // Callback to inform load completion
       callback.call(this,
         records.map(
