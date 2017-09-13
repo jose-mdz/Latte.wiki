@@ -93,7 +93,7 @@ DialogView.input("Change Password",
  }
 );
 ```
-####Validation
+#### Validation
 The validation callback passes two arguments:
 - `values` An object with the values of the inputs
 - `inputs` An object with the `InputItem` objects of the inputs
@@ -105,7 +105,7 @@ The validation result is processed as follows:
 - If no result of validation, the `isValid` flag of the form will be checked.
 - If result is a `callback`, then the process will be repeated after executing the callback.
 
-####Validating the Form Through a Callback
+#### Validating the Form Through a Callback
 When validating, instead of returning a boolean you may return a callback to indicate further operations need to be performed to validate the form. Then the execution will proceed to call the `save` callback.
 
 For example, imagine for the password dialog, that when validating you need to get to the server to check if the `current` password is valid. In this case the return of the validation callback should be another callback.
@@ -130,7 +130,7 @@ For example, imagine for the password dialog, that when validating you need to g
 ```
 In this example, the code in the `Dialog.input` method will automatically call the handler, disable the dialog while the callback is being executed, and enable the dialog once the callback has completed. The treatment given to the result works just as originally intended, you may return a `boolean` to indicate validation success, or return nothing to let the form's `isValid` flag determine the valid state of the data.
 
-##TabView
+## TabView
 Basic usage of a TabView
 ```typescript
 /*
