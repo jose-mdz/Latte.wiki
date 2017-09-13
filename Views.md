@@ -1,6 +1,6 @@
 Views are fragments of UI that contains other views, along with gizmos that make them useful for specific things.
 
-##View Life Cycle
+## View Life Cycle
 Views may contain other views through its `container` property.
 
 ```typescript
@@ -37,7 +37,7 @@ class MyView extends View{
 }
 ```
 
-####The `View` Class Implements `ISaveContainer`
+#### The `View` Class Implements `ISaveContainer`
 In order for the `View` object to keep track of the changes that happen inside of it. For example:
 ```typescript
 class MyView extends ColumnView{
@@ -56,9 +56,9 @@ class MyView extends ColumnView{
 }
 ```
 
-##DialogView
+## DialogView
 Dialog view is used to present dialogs to the user.
-###`DialogView.input()`
+### `DialogView.input()`
 This method is a very powerful yet practical way to ask the user for input data in a dialog.
 Presents inputs to the user. You can quickly set up the dialog by specifying:
 
