@@ -4,7 +4,7 @@ Forms are basic components of every application used for asking input of some so
 - [InputItem](https://github.com/menendezpoo/Latte/wiki/Forms#inputitem). Basic items who compose inputs in a form.
 - [FormItem & FormView](https://github.com/menendezpoo/Latte/wiki/Forms#formitem--formview). Forms hold inputs to ask for values, or show them.
 
-#ValueItem
+# ValueItem
 
 The class `ValueItem` is specifically design for items that represent a value of some type. For example, a text boxes are used to represent strings, checkboxes are used for represent booleans and so on. 
 
