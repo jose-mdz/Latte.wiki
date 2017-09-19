@@ -1,5 +1,8 @@
 The following fields can be used to mark metadata on records specification
 
+- **category**: Specifies a category of the field
+- **defaultValue**: Specifies a default value
+- **hint**: Gives a hint about the value
 - **loaderFunction**:Function Method to use as loader of suggestions, when `type` set to `record`
 - **options**:(Array|Object) Options to display if `type` set to `combo`. If Object, keys will be used as values
 - **readonly**:boolean Flag to indicate if field should be read-only. 
