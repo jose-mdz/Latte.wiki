@@ -137,7 +137,7 @@ Latte makes use of the `LatteEvent` class to manage its own internal events. Use
     }
 ```
 
-As a general rule of thumb, **never subscribe to events** raised by the object where the code lives, instead, make use of the `onSomethingHappened` method. Event when dealing with an inherited event.
+As a general rule of thumb, **never subscribe to events** raised by the object where the code lives, instead, make use of the `onSomethingHappened` method.
 
 ```typescript
     /**
@@ -147,6 +147,20 @@ As a general rule of thumb, **never subscribe to events** raised by the object w
         if(this._somethingHappened){
             this._somethingHappened.raise();
         }
+       
+        // Here goes the code to react to this event, within the object.
+    }
+```
+
+Even when dealing with an inherited event.
+
+
+```typescript
+    /**
+     * Override.
+     */
+    onSomethingHappened(){
+        super.onSomethingHappened();
        
         // Here goes the code to react to this event, within the object.
     }
