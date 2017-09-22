@@ -4,9 +4,9 @@ Design patterns all over the framework allows us to have a magnificent level of 
 This pattern is all about finding the right peace of code in no time.
 ```typescript
 /**
- *
+ * Don't forget the class main documentation
  */
-export class ValueDataBind extends Object {
+export class MyClass {
 
     //region Static
     //endregion
@@ -15,10 +15,10 @@ export class ValueDataBind extends Object {
     //endregion
 
     /**
-     *
+     * Creates the object
      */
     constructor() {
-        super();
+
     }
 
     //region Private Methods
