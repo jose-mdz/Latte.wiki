@@ -82,7 +82,7 @@ export class MyClass {
 Useful for reacting to changes of properties.
 
 ```typescript
-/**
+    /**
      * Property field
      */
     private _name: string = null;
