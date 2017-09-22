@@ -5,6 +5,8 @@ Data Binding in latte comes down to two types of binding:
 - Single. Handled by the `ValueSingleDataBind` class. Binds the value of two objects.
 - Double. Handled by the `ValueDataBind` class.
 
+DataBinding is automagically implemented on some parts of the framework, like the `DataRecordFormItem` class.
+
 ## Actors
 An actor is represented by the `DataBindActor` and its composed of the following items:
 - Object.
