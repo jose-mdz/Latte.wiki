@@ -12,6 +12,7 @@
 - [DataLatte](https://github.com/menendezpoo/Latte/wiki/DataLatte)
 - [Remote Calls](https://github.com/menendezpoo/Latte/wiki/Remote-Calls)
 - [Data Security](https://github.com/menendezpoo/Latte/wiki/Data-Security)
+- [Data Binding](/menendezpoo/Latte/wiki/Data-Binding)
 
 **latte.ui**
 - [Hello UI](https://github.com/menendezpoo/Latte/wiki/Hello-UI)
