@@ -137,6 +137,21 @@ Latte makes use of the `LatteEvent` class to manage its own internal events. Use
     }
 ```
 
+As a general rule of thumb, **never subscribe to events** raised by the object where the code lives, instead, make use of the `onSomethingHappened` method. Event when dealing with an inherited event.
+
+```typescript
+    /**
+     * Use this method to invoke the event.
+     */
+    onSomethingHappened(){
+        if(this._somethingHappened){
+            this._somethingHappened.raise();
+        }
+       
+        // Here goes the code to react to this event, within the object.
+    }
+```
+
 ## PropertyChanged Pattern
 Useful for reacting to changes of properties.
 
