@@ -61,6 +61,23 @@ This is a popular one, and makes better usage of memory. This is the best recomm
     }
 ```
 
+## EmptyConstructor Pattern
+Generally keep in mind that objects in your designs should avoid required arguments in the constructor. 
+
+There are many reasons for this, but a general rule of thumb is, make use of the **LazyInstantiation** pattern in order to keep memory clean, and hence, overall performance of the application.
+
+```typescript
+export class MyClass {
+
+    /**
+     * Empty Constructor!
+     */
+    constructor() {
+
+    }
+}
+```
+
 ## PropertyChanged Pattern
 Useful for reacting to changes of properties.
 
