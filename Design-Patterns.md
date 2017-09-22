@@ -17,7 +17,10 @@ module latte {
 ```
 
 ## ClassRegions Pattern
-This pattern is all about finding the right peace of code in no time.
+This pattern is all about finding the right peace of code in no time. Always, Always refactor your code to adapt to this pattern, even if your class is relatively small. 
+
+Navigation through this regions is super effective using your IDE's keyboard shortcuts of code folding.
+
 ```typescript
 /**
  * Don't forget the class main documentation
