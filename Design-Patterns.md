@@ -1,5 +1,21 @@
 Design patterns all over the framework allows us to have a magnificent level of code maintenance.
 
+## LatteNamespace Pattern
+Write all your code under the `latte` namespace. This will make your coding easier.
+```typescript
+module latte {
+
+    /**
+     * Your code goes here
+     */
+    export class MyClass extends MySuperClass {
+
+
+    }
+
+}
+```
+
 ## ClassRegions Pattern
 This pattern is all about finding the right peace of code in no time.
 ```typescript
