@@ -31,7 +31,7 @@ The following fields can be used to mark metadata on records specification
   * `custom`
   * `record`
   * `record-combo`
-- **visible**:boolean | `if-inserted` | `if-not-inserted` Indicates if field should be visible on UI
+- **visible**:boolean | `if-inserted` | `if-not-inserted` | `if-value` Indicates if field should be visible on UI
 
 Example:
 ```typescript
