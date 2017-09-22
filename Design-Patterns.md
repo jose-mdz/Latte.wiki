@@ -128,8 +128,7 @@ Latte makes use of the `LatteEvent` class to manage its own internal events. Use
     }
     
     /**
-     * Raises the <c>somethingHappened</c> event.
-     * USE THIS METHOD TO INVOKE THE EVENT.
+     * Use this method to invoke the event.
      */
     onSomethingHappened(){
         if(this._somethingHappened){
