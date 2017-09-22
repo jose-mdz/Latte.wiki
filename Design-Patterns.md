@@ -43,7 +43,7 @@ export class MyClass {
 This is a popular one, and makes better usage of memory. This is the best recommendation for creating components that affect DOM.
 
 ```typescript
-/**
+    /**
      * Field for button property
      */
     private _button: ButtonItem;
