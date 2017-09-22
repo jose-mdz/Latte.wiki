@@ -39,6 +39,28 @@ export class MyClass {
 }
 ```
 
+## LazyInstantiation Pattern
+This is a popular one, and makes better usage of memory. This is the best recommendation for creating components that affect DOM.
+
+```typescript
+/**
+     * Field for button property
+     */
+    private _button: ButtonItem;
+
+    /**
+     * Gets the button
+     *
+     * @returns {ButtonItem}
+     */
+    get button(): ButtonItem {
+        if (!this._button) {
+            let lazy: ButtonItem = this._button = new ButtonItem("My Button");
+        }
+        return this._button;
+    }
+```
+
 ## PropertyChanged Pattern
 Useful for reacting to changes of properties.
 
