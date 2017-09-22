@@ -78,6 +78,66 @@ export class MyClass {
 }
 ```
 
+## Property Pattern
+Generally make use of properties (getters and setters). Name the private field of the property like the property, prefixed with an underscore (`_`)
+
+```typescript
+    /**
+     * Property field
+     */
+    private _name: string = null;
+    
+    /**
+     * Gets or sets the value of a property named name.
+     *
+     * @returns {string}
+     */
+    get name(): string{
+        return this._name;
+    }
+    
+    /**
+     * Gets or sets the value of a property named name.
+     *
+     * @param {string} value
+     */
+    set name(value: string){
+        this._name = value;
+    }
+```
+
+## Event Pattern
+Latte makes use of the `LatteEvent` class to manage its own internal events. Use **LazyInstantiation** for managing the events, and invoke them using a method named like the event, prefixed with `on`.
+
+```typescript
+    /**
+     * Back field for event
+     */
+    private _somethingHappened: LatteEvent;
+    
+    /**
+     * Gets an event raised when something happens
+     *
+     * @returns {LatteEvent}
+     */
+    get somethingHappened(): LatteEvent{
+        if(!this._somethingHappened){
+            this._somethingHappened = new LatteEvent(this);
+        }
+        return this._somethingHappened;
+    }
+    
+    /**
+     * Raises the <c>somethingHappened</c> event.
+     * USE THIS METHOD TO INVOKE THE EVENT.
+     */
+    onSomethingHappened(){
+        if(this._somethingHappened){
+            this._somethingHappened.raise();
+        }
+    }
+```
+
 ## PropertyChanged Pattern
 Useful for reacting to changes of properties.
 
