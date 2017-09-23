@@ -37,7 +37,7 @@ class MyView extends MyViewBase{
 
 ```html
 <div data-class="MyViewBase">
-  <div data-event="click:handleClick">Some Button</div>
+  <div data-event="click:handleClick;focus:handleFocus">Some Button</div>
 </div>
 ```
 ```typescript
@@ -45,6 +45,10 @@ class MyView extends MyViewBase{
  
   handleClick(e: MouseEvent){
     // Do Something
+  }
+
+  handleFocus(e: Event){
+    // Will be called when focus
   }
 
 }
@@ -55,7 +59,7 @@ class MyView extends MyViewBase{
 <div data-class="MyViewBase">
   <form>
    <input data-bind="email" placeholder="Enter your email">
-   <button data-event="click:send;focus:handle_focus">Send</button>
+   <button data-event="click:send">Send</button>
   </form>
 </div>
 ```
@@ -71,10 +75,6 @@ class MyView extends MyViewBase{
     //  in the email field, because of the binding
 
     alert(this['email']) // Used literal because direct property not declared in TypeScript
-  }
-
-  focus(e: Event){
-    // Will be called when focus
   }
 
 }
