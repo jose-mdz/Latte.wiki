@@ -5,6 +5,7 @@ It's common to desire Drag & Drop style for reordering items in a container. Fol
 - Initialize draggable items
 - Handle `MouseMove` on container
 - Implement a `itemAt` method
+- Handle `itemDrop`
 - Correct Items `Collection` if necessary
 
 ## Initialize Draggable Items
@@ -45,27 +46,6 @@ private handleBeingDragged(item){
 
     // Insert next to dragging element
     item.element.after(this._spacer.element);
-}
-
-/**
- * Handles drop of item
- * @param {latte.Item} item
- */
-private handleDrop(item: Item){
-
-    // Move card in DOM
-    item.element.insertAfter(this._spacer.element);
-
-    // Remove spacer
-    this._spacer.removeFromParent();
-    this._spacer = null;
-
-    // Correct collection
-    this.correctCollection();
-
-    // Detonate event
-    this.onSorted();
-
 }
 ```
 
@@ -124,5 +104,31 @@ private itemAt(x: number, y: number): Item{
         }
     }
     return null;
+}
+```
+
+## Handle `itemDrop`
+```typescript
+
+
+/**
+ * Handles drop of item
+ * @param {latte.Item} item
+ */
+private handleDrop(item: Item){
+
+    // Move card in DOM
+    item.element.insertAfter(this._spacer.element);
+
+    // Remove spacer
+    this._spacer.removeFromParent();
+    this._spacer = null;
+
+    // Correct collection
+    this.correctCollection();
+
+    // Detonate event
+    this.onSorted();
+
 }
 ```
