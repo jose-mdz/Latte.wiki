@@ -39,7 +39,7 @@ private handleBeingDragged(item){
 
     let itemBounds = Rectangle.fromElement(item.raw);
 
-    this._spacer = new DivElement('.drag-drop-spacer');
+    this._spacer = new DivElement('drag-drop-spacer');
     this._spacer.style.width = itemBounds.width + 'px';
     this._spacer.style.height = itemBounds.height + 'px';
 
