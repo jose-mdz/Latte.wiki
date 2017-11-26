@@ -81,5 +81,12 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
 - **Be amazed by the console message** `Hello World`
 
 # You did it!
+
 Setting up your first project is always the hardest part. Now, let's review a copule of things that you learnt by following this tutorial:
-- 
+
+- Start a new latte based project.
+- Declare a TypeScript class to run code.
+- There is a global `log` function that pretty much does the same thing of `console.log`.
+- You compiled a module named app.
+- You configured a virtual server (if using Apache) to host it in your machine.
+
