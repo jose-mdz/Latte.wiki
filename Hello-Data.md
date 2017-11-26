@@ -6,7 +6,7 @@ This tutorial will guide you to have a good idea how to manage data with Latte, 
 Following the same methodology you did in [Hello World](https://github.com/menendezpoo/Latte/wiki/Hello-World) set up a project named `Contacts` on the URL `http://contacts.local`.
 
 > 🔒**Security Warning** Never use code like this on production.
-> <br>Further reading this documentation will teach you how to secure your records.
+> <br>Further reading into latte documentation will teach you how to secure your applications.
 
 # Create Contacts Database
 - Go to your favorite MySQL tool and create a database named `contacts`
