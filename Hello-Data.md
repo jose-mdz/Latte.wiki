@@ -8,7 +8,7 @@ Following the same methodology you did in [Hello World](https://github.com/menen
 > 🔒**Security Warning** Never use code like this on production.
 > <br>Further reading this documentation will teach you how to secure your records.
 
-#Create Contacts Database
+# Create Contacts Database
 - Go to your favorite MySQL tool and create a database named `contacts`
 - Create a table named `person` with the following specification:
 
@@ -24,7 +24,7 @@ Following the same methodology you did in [Hello World](https://github.com/menen
 **❗️ Dont forget to make the `idperson` field auto-incremental**
 - For convenience, mark all fields as nullable.
 
-#Update `module.json`
+# Update `module.json`
 - Go to the `/Contacts/latte/app/module.json` file
 - Leave it like this:
 ```json
@@ -55,7 +55,7 @@ You declared three important things here:
 
 You can know more about what you may declare on [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
 
-#Compile
+# Compile
 - Take a look to your `app` module files. They should look like this:
 ```
 📂 app/
@@ -109,7 +109,7 @@ module latte{
 - Then it assigns the attributes to the object.
 - It calls the `save()` method to store the person record.
 
-##Give It a Try
+## Give It a Try
 - Compile the module
 - Go to your browser (http://contacts.local)
 - Open the console
@@ -120,7 +120,7 @@ module latte{
 - Go to your MySQL client and check the contents of the `person` table.
 - Yeah. It was that easy.
 
-#Time to Write SQL
+# Time to Write SQL
 - Go to the `Person.php` file and leave it like this:
 ```php
 <?php
@@ -149,7 +149,7 @@ Although you only added one method, there is a log going on here:
 - The method you are invoking is called `arrayOf`. 
 - This literally means, retrieve all rows in `person` table, converted to `Person` objects.
 
-##Give It a Try
+## Give It a Try
 - Compile the module
 - Go to your browser (http://contacts.local)
 - Open the console
@@ -165,7 +165,7 @@ The result on the console should be an array of one element, the `Person` object
 - When sending the call, you receive the data returned by the method in the *callback*.
 - The body of our handling callback simply logs to the console the data returned by the `catalog()` call.
 
-#What You Have Learned
+# What You Have Learned
 - If you should let Latte know your database connection parameters.
 - You should declare the records you use in [module.json](https://github.com/menendezpoo/Latte/wiki/module.json-Specification).
 - Latte creates the files for the Records stub automatically for you.
@@ -173,7 +173,7 @@ The result on the console should be an array of one element, the `Person` object
 - When submitting a SQL query you may retrieve records automatically.
 - You may seamlessly pass data and call methods on server from JavaScript (or TypeScript for that matter)
 
-##Where to Go Now?
+## Where to Go Now?
 
 Now that you now how to handle data, you may want to learn how to place it on your DOM.
 
