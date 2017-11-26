@@ -15,12 +15,12 @@ This file goes inside a `module` directory and contains metadata about the modul
 |ua-main|string|Specifies the TypeScript Main class
 |version|string|Version of the module
 
-#Details About Fields
+# Details About Fields
 
-##`after-make` and `before-make`
+## `after-make` and `before-make`
 Array of file paths to execute after making the module release (relative to the module)
 
-##`connection`
+## `connection`
 The connection parameter is used to specify a connection to a database. It may either include the parameters of the connection, or name a file where the connection parameters reside.
 
 If parameters embedded:
@@ -64,30 +64,30 @@ The contents of the file `connection.json` should be a lone JSON object, for exa
 }
 ```
 
-##`module-include`
+## `module-include`
 Modules to include as a dependency
 
-##`php-include`
+## `php-include`
 Array of names of php classes you want to include on PHP code.
 
-##`release-export`
+## `release-export`
 Array of file paths to export along with compiled code (relative to support/)
 
-##`records`
+## `records`
 Array of names of database tables you want to use as records in the module.
 
-##`ts-include`
+## `ts-include`
 Array of files paths to include as reference when compiling TypeScript (relative to support/)
 
-##`ua-include-css`
+## `ua-include-css`
 Array of CSS file paths to include along with module code.(relative to support/)
 
-##`ua-include-js`
+## `ua-include-js`
 Array of JavaScript file paths to include along with module code.(relative to support/)
 
-##`ua-main`
+## `ua-main`
 Specifies the Main class at TypeScript level. The default value for this field is `latte.Main`
 
-##`version`
+## `version`
 Version of the module
 
