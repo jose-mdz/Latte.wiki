@@ -80,3 +80,6 @@ You may have to adapt to your own configuration of Apache or Web Server of your 
 - Open the console of your browser.
 - **Be amazed by the console message** `Hello World`
 
+# You did it!
+Setting up your first project is always the hardest part. Now, let's review a copule of things that you learnt by following this tutorial:
+- 
