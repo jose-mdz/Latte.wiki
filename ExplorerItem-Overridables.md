@@ -148,7 +148,7 @@ getCanBeDeleted(): boolean{
   return false;
 }
 ```
-## Showing a Detail View
+## Showing a custom Detail View
 You may return a view who handles detail of the item when selected.
 ```typescript
 /**
@@ -159,6 +159,20 @@ getDetailView(): View{
   return new PersonView(this.person);
 }
 ```
+
+## Showing a Custom Children View
+By default, children are added in a ListView.
+```typescript
+/**
+ * Gets the children view of the item
+ * @Override
+ */
+getChildrenView(): View{
+  return new PeopleView();
+}
+```
+
+
 ## Modifying the TreeItem and ListViewItem
 The item automatically creates this items to represent them in the explorer, though you can change them in order to add further customization
 ```typescript
