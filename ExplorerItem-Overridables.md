@@ -152,10 +152,10 @@ getCanBeDeleted(): boolean{
 You may add items to the detail options button
 ```typescript
 /**
- * Gets the items of the detail view
+ * Gets the items of the options in detail view
  * @Override
  */
-getDetailViewItems(): Item[]{
+getDetailViewOptions(): Item[]{
   return [new ButtonItem("My Option")];
 }
 ```
