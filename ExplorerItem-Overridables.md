@@ -148,6 +148,17 @@ getCanBeDeleted(): boolean{
   return false;
 }
 ```
+## Adding Items to the Detail Options Button
+You may add items to the detail options button
+```typescript
+/**
+ * Gets the items of the detail view
+ * @Override
+ */
+getDetailViewItems(): Item[]{
+  return [new ButtonItem("My Option")];
+}
+```
 ## Showing a custom Detail View
 You may return a view who handles detail of the item when selected.
 ```typescript
